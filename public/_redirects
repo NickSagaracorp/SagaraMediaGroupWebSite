@@ -1,0 +1,20 @@
+# Exact rules first so they are not shadowed by later splats.
+
+# Enlace antiguo de LinkedIn ("Book your free consultation")
+/appointments  /contact/  301
+/appointments/  /contact/  301
+
+# Apps: la raíz /apps/ lleva a la política de privacidad general de las apps
+/apps  /apps/privacy-policy/  301
+/apps/  /apps/privacy-policy/  301
+/es/apps  /es/apps/politica-de-privacidad/  301
+/es/apps/  /es/apps/politica-de-privacidad/  301
+# Rutas anteriores por app → páginas generales
+/apps/aquacontrol-biofloc/delete-account/  /apps/delete-account/  301
+/es/apps/aquacontrol-biofloc/eliminar-cuenta/  /es/apps/eliminar-cuenta/  301
+
+# URLs de la estructura anterior (inglés bajo /en/) → inglés en la raíz
+/en/*  /:splat  301
+/apps/aquacontrol-biofloc/*  /apps/privacy-policy/  301
+/es/apps/aquacontrol-biofloc/*  /es/apps/politica-de-privacidad/  301
+/appointments/*  /contact/  301
