@@ -1,0 +1,607 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Modernización de aplicaciones .NET y ASP.NET legadas a .NET 10 | Sagara Software</title>
+    <meta
+      name="description"
+      content="Migramos aplicaciones ASP.NET Web Forms, MVC y .NET Framework a .NET 10 por fases, sin detener tu operación ni perder la lógica de negocio. Auditoría gratuita."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://sagaramediagroup.com/es/software/modernizacion-dotnet/" />
+    <link rel="alternate" hreflang="es" href="https://sagaramediagroup.com/es/software/modernizacion-dotnet/" />
+    <link rel="alternate" hreflang="en" href="https://sagaramediagroup.com/software/legacy-dotnet-modernization/" />
+    <link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/software/legacy-dotnet-modernization/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Sagara Media Group" />
+    <meta property="og:locale" content="es_US" />
+    <meta
+      property="og:title"
+      content="Modernización de aplicaciones .NET y ASP.NET legadas a .NET 10 | Sagara Software"
+    />
+    <meta
+      property="og:description"
+      content="Migramos aplicaciones ASP.NET Web Forms, MVC y .NET Framework a .NET 10 por fases, sin detener tu operación ni perder la lógica de negocio. Auditoría gratuita."
+    />
+    <meta property="og:url" content="https://sagaramediagroup.com/es/software/modernizacion-dotnet/" />
+    <meta property="og:image" content="https://sagaramediagroup.com/assets/img/og-default.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Modernización de aplicaciones .NET y ASP.NET legadas a .NET 10 | Sagara Software"
+    />
+    <meta
+      name="twitter:description"
+      content="Migramos aplicaciones ASP.NET Web Forms, MVC y .NET Framework a .NET 10 por fases, sin detener tu operación ni perder la lógica de negocio. Auditoría gratuita."
+    />
+    <meta name="twitter:image" content="https://sagaramediagroup.com/assets/img/og-default.png" />
+    <meta name="theme-color" content="#152350" />
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/site.css?v=20261015" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Modernización de aplicaciones .NET legadas",
+        "description": "Migramos aplicaciones ASP.NET Web Forms, MVC y .NET Framework a .NET 10 por fases, sin detener tu operación ni perder la lógica de negocio. Auditoría gratuita.",
+        "url": "https://sagaramediagroup.com/es/software/modernizacion-dotnet/",
+        "areaServed": { "@type": "Country", "name": "United States" },
+        "availableLanguage": ["es", "en"],
+        "provider": {
+          "@type": "Organization",
+          "name": "Sagara Media Group",
+          "url": "https://sagaramediagroup.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Buford",
+            "addressRegion": "GA",
+            "addressCountry": "US"
+          }
+        },
+        "inLanguage": "es"
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Tenemos que reescribir todo desde cero?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Casi nunca. En la mayoría de los casos se migra por partes, conservando la lógica de negocio y reemplazando módulos uno a uno. Reescribir todo solo tiene sentido cuando el sistema es pequeño o la lógica actual ya no refleja cómo opera el negocio."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Se detiene la operación durante la migración?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. El sistema actual sigue funcionando mientras construimos el nuevo por fases. El corte final se planifica fuera de horario pico y con un plan de regreso."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto tarda una modernización?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Depende del tamaño y del estado del sistema. Una aplicación mediana suele tomar de 2 a 6 meses por fases. El discovery te da un calendario cerrado antes de firmar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Y si no tenemos documentación o el desarrollador original ya no está?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Es lo más común. La auditoría y el discovery reconstruyen cómo funciona el sistema a partir del código, la base de datos y entrevistas con quienes lo usan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué pasa con SQL Server 2016 o versiones anteriores?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SQL Server 2016 dejó de recibir parches de seguridad gratuitos el 14 de julio de 2026; solo quedan las Extended Security Updates pagadas y temporales. Planificamos la actualización a una versión soportada o a Azure SQL como parte de la modernización."
+            }
+          }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://sagaramediagroup.com/es/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Software a medida",
+            "item": "https://sagaramediagroup.com/es/software/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Modernización de .NET",
+            "item": "https://sagaramediagroup.com/es/software/modernizacion-dotnet/"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+    <header class="site">
+      <nav class="nav" aria-label="Principal">
+        <a class="logo" href="/es/">
+          <img src="/assets/img/logo.svg" alt="Sagara Media Group" width="122" height="32" />
+        </a>
+        <div class="nav-links" id="navLinks">
+          <a href="/es/software/" aria-current="page">Software</a>
+          <a href="/es/automatizacion-ia/">Automatización IA</a>
+          <a href="/es/crm-steps/">CRM Steps</a>
+          <a href="/es/digital/">Digital</a>
+          <a class="btn btn-primary nav-cta-mobile" href="/es/software/auditoria-gratuita/">
+            Auditoría gratuita
+          </a>
+        </div>
+        <div class="nav-right">
+          <a
+            class="lang-switch"
+            href="/software/legacy-dotnet-modernization/"
+            hreflang="en"
+            lang="en"
+            aria-label="English version"
+          >
+            EN
+          </a>
+          <a class="btn btn-primary nav-cta" href="/es/software/auditoria-gratuita/">
+            <svg
+              viewBox="0 0 24 24"
+              width="16"
+              height="16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="3" y="4" width="18" height="18" rx="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+            Auditoría gratuita
+          </a>
+          <button
+            class="nav-toggle"
+            id="navToggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="navLinks"
+            aria-label="Abrir menú"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main id="main">
+      <nav class="crumbs wrap" aria-label="Ruta">
+        <ol>
+          <li><a href="/es/">Inicio</a></li>
+          <li><a href="/es/software/">Software a medida</a></li>
+          <li><span aria-current="page">Modernización de .NET</span></li>
+        </ol>
+      </nav>
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <span class="unit-label">Modernización de .NET legado</span>
+            <h1>¿Tu negocio todavía depende de una aplicación ASP.NET vieja?</h1>
+            <p class="lede">
+              Modernizamos aplicaciones .NET legadas — Web Forms, MVC, WCF, .NET Framework — a .NET 10 sin
+              empezar de cero, sin detener tu operación y sin tirar la lógica de negocio que te costó años
+              construir.
+            </p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="/es/software/auditoria-gratuita/">Pedir auditoría gratuita</a>
+              <a class="btn btn-ghost" href="#como-trabajamos">Ver cómo trabajamos</a>
+            </div>
+            <p class="microcopy">
+              Trabajamos con .NET desde sus versiones beta. Hoy mantenemos en producción aplicaciones ASP.NET
+              MVC para clientes que llevan más de una década con nosotros.
+            </p>
+          </div>
+          <div>
+            <div class="panel">
+              <div class="panel-head">
+                <span class="dot"></span>
+                ruta típica de modernización
+              </div>
+              <div class="panel-row good">
+                <span class="k">.NET Framework 4.x</span>
+                <span class="v">.NET 10 LTS</span>
+              </div>
+              <div class="panel-row good">
+                <span class="k">Web Forms</span>
+                <span class="v">Blazor</span>
+              </div>
+              <div class="panel-row good">
+                <span class="k">MVC 5 / WCF</span>
+                <span class="v">ASP.NET Core</span>
+              </div>
+              <div class="panel-row bad">
+                <span class="k">SQL Server 2016 o anterior</span>
+                <span class="v">sin parches</span>
+              </div>
+              <div class="panel-row good">
+                <span class="k">Operación durante la migración</span>
+                <span class="v">sin apagón</span>
+              </div>
+              <div class="panel-foot">
+                SQL Server 2016 dejó de recibir parches de seguridad gratuitos de Microsoft el 14 de julio de
+                2026.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="tint">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Señales de que ya es momento</h2>
+            <p>Si reconoces dos o más, el sistema ya te está costando más de lo que parece.</p>
+          </div>
+          <div class="features">
+            <div class="feat">
+              <h3>Nadie quiere tocar el código</h3>
+              <p>
+                Cada cambio pequeño tarda semanas porque nadie está seguro de qué se rompe. El que lo entendía
+                ya no está.
+              </p>
+            </div>
+            <div class="feat">
+              <h3>Solo corre en un servidor específico</h3>
+              <p>
+                Depende de un Windows Server, un IIS o una versión de SQL Server que nadie se atreve a
+                actualizar.
+              </p>
+            </div>
+            <div class="feat">
+              <h3>Integrar algo nuevo es imposible</h3>
+              <p>
+                Conectar pagos, un CRM o una app móvil se vuelve un proyecto enorme porque el sistema no
+                expone APIs.
+              </p>
+            </div>
+            <div class="feat">
+              <h3>Seguridad y cumplimiento en riesgo</h3>
+              <p>
+                Componentes sin soporte, sin parches y sin registro de auditoría. Una auditoría de seguridad o
+                de cumplimiento lo va a señalar.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Qué modernizamos</h2>
+            <p>
+              No siempre hay que reescribir. A veces basta con actualizar por partes; la auditoría decide qué
+              conviene.
+            </p>
+          </div>
+          <div class="features">
+            <div class="feat">
+              <h3>ASP.NET Web Forms → Blazor</h3>
+              <p>
+                Web Forms no existe en .NET moderno. Lo llevamos a Blazor (Server, WebAssembly o Auto)
+                conservando el modelo de componentes que tu equipo ya entiende.
+              </p>
+            </div>
+            <div class="feat">
+              <h3>ASP.NET MVC 5 → ASP.NET Core</h3>
+              <p>
+                Migración de controladores, vistas, autenticación y dependencias a ASP.NET Core sobre .NET 10.
+              </p>
+            </div>
+            <div class="feat">
+              <h3>WCF y servicios SOAP → APIs modernas</h3>
+              <p>
+                Servicios expuestos como Web API o gRPC, documentados y listos para integrarse con otros
+                sistemas.
+              </p>
+            </div>
+            <div class="feat">
+              <h3>Entity Framework 6 y SQL Server</h3>
+              <p>
+                Migración a EF Core y actualización a una versión soportada de SQL Server, o a Azure SQL, con
+                pruebas de datos antes del corte.
+              </p>
+            </div>
+            <div class="feat">
+              <h3>Del servidor propio a la nube, si conviene</h3>
+              <p>
+                Contenedores, Azure o AWS cuando reducen costo o riesgo. Si tu servidor actual funciona bien,
+                no te empujamos a moverlo.
+              </p>
+            </div>
+            <div class="feat">
+              <h3>Seguridad y observabilidad</h3>
+              <p>
+                Autenticación moderna, secretos fuera del código, registros y monitoreo: lo que un sistema
+                legado casi nunca tiene.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="como-trabajamos" class="tint">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Cómo migramos sin detener tu negocio</h2>
+            <p>Por fases: el sistema viejo y el nuevo conviven hasta que cada módulo está probado.</p>
+          </div>
+          <ol class="steps">
+            <li class="step">
+              <div class="when">Paso 1</div>
+              <div>
+                <h3>Auditoría del sistema actual</h3>
+                <p>
+                  Inventario de módulos, dependencias, versiones, lógica de negocio y riesgos de seguridad.
+                  Aquí se decide si conviene actualizar, reescribir o combinar.
+                </p>
+              </div>
+            </li>
+            <li class="step">
+              <div class="when">Paso 2</div>
+              <div>
+                <h3>Plan de migración por fases</h3>
+                <p>Priorizamos por riesgo y valor. Cada fase tiene alcance, precio y fecha por escrito.</p>
+              </div>
+            </li>
+            <li class="step">
+              <div class="when">Paso 3</div>
+              <div>
+                <h3>Migración módulo por módulo</h3>
+                <p>
+                  El sistema nuevo va reemplazando al viejo por partes, con pruebas automatizadas que comparan
+                  resultados entre ambos.
+                </p>
+              </div>
+            </li>
+            <li class="step">
+              <div class="when">Paso 4</div>
+              <div>
+                <h3>Corte y soporte</h3>
+                <p>
+                  Cambio final planificado fuera de horario pico, con plan de regreso si algo falla, y soporte
+                  continuo después.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section class="band">
+        <div class="wrap">
+          <div class="band-grid">
+            <div>
+              <h2>Veinte años en .NET, no un curso reciente</h2>
+              <p class="mt-16">
+                Empezamos con Visual Basic 5 y trabajamos con .NET desde sus versiones beta. Hemos visto pasar
+                Web Forms, MVC, WCF y cada versión de SQL Server, y sabemos dónde se esconde la lógica de
+                negocio en un sistema de 15 años.
+              </p>
+            </div>
+            <div class="tenure">
+              <div class="head">Sistemas que hemos construido y mantenemos</div>
+              <ul class="proof-list">
+                <li>Plataformas MLM en producción</li>
+                <li>Cobranzas y CRMs para agencias legales</li>
+                <li>Sistemas contables e integraciones bancarias</li>
+                <li>Récords médicos y gestión de propiedades</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="empezar">
+        <div class="wrap">
+          <div class="offer">
+            <h2>Cómo empezamos</h2>
+            <p class="lede">
+              Una migración mal planificada cuesta más que el sistema viejo. Por eso empezamos entendiendo qué
+              tienes antes de cotizar qué construir.
+            </p>
+            <div class="price-row">
+              <div class="price-box">
+                <div class="amount">$0</div>
+                <div class="tag">Auditoría: 30 minutos + resumen por escrito</div>
+              </div>
+              <div class="price-box">
+                <div class="amount">
+                  $2,500
+                  <span>– $5,000</span>
+                </div>
+                <div class="tag">Discovery técnico de 2 semanas, acreditable al proyecto</div>
+              </div>
+            </div>
+            <div class="guarantee">
+              Nada se construye sin alcance, hitos y precio fijo por escrito. Si el discovery muestra que no
+              necesitas un proyecto a medida, te lo decimos.
+            </div>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="/es/software/auditoria-gratuita/">Pedir auditoría gratuita</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="faq">
+        <div class="wrap">
+          <div class="section-head"><h2>Preguntas frecuentes</h2></div>
+          <div class="faq">
+            <details>
+              <summary>¿Tenemos que reescribir todo desde cero?</summary>
+              <p>
+                Casi nunca. En la mayoría de los casos se migra por partes, conservando la lógica de negocio y
+                reemplazando módulos uno a uno. Reescribir todo solo tiene sentido cuando el sistema es
+                pequeño o la lógica actual ya no refleja cómo opera el negocio.
+              </p>
+            </details>
+            <details>
+              <summary>¿Se detiene la operación durante la migración?</summary>
+              <p>
+                No. El sistema actual sigue funcionando mientras construimos el nuevo por fases. El corte
+                final se planifica fuera de horario pico y con un plan de regreso.
+              </p>
+            </details>
+            <details>
+              <summary>¿Cuánto tarda una modernización?</summary>
+              <p>
+                Depende del tamaño y del estado del sistema. Una aplicación mediana suele tomar de 2 a 6 meses
+                por fases. El discovery te da un calendario cerrado antes de firmar.
+              </p>
+            </details>
+            <details>
+              <summary>¿Y si no tenemos documentación o el desarrollador original ya no está?</summary>
+              <p>
+                Es lo más común. La auditoría y el discovery reconstruyen cómo funciona el sistema a partir
+                del código, la base de datos y entrevistas con quienes lo usan.
+              </p>
+            </details>
+            <details>
+              <summary>¿Qué pasa con SQL Server 2016 o versiones anteriores?</summary>
+              <p>
+                SQL Server 2016 dejó de recibir parches de seguridad gratuitos el 14 de julio de 2026; solo
+                quedan las Extended Security Updates pagadas y temporales. Planificamos la actualización a una
+                versión soportada o a Azure SQL como parte de la modernización.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="tint">
+        <div class="wrap">
+          <div class="section-head"><h2>Lo que suele venir después</h2></div>
+          <div class="next-links">
+            <a href="/es/software/integraciones-y-apis/">
+              <span class="q">¿El sistema nuevo tiene que hablar con tus otras aplicaciones?</span>
+              <span class="to">Integraciones y APIs</span>
+            </a>
+            <a href="/es/software/integracion-quickbooks/">
+              <span class="q">¿Tu contabilidad vive en QuickBooks?</span>
+              <span class="to">Integración con QuickBooks</span>
+            </a>
+            <a href="/es/automatizacion-ia/">
+              <span class="q">¿Parte del problema es trabajo manual repetitivo?</span>
+              <span class="to">Automatización con IA</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div class="foot-brand">
+            <img src="/assets/img/logo.svg" alt="Sagara Media Group" width="107" height="28" loading="lazy" />
+            <p>
+              Resolvemos problemas operativos de pequeñas y medianas empresas con IA, automatización y
+              software a medida.
+            </p>
+          </div>
+          <div class="foot-col">
+            <h2>Sagara Software</h2>
+            <ul>
+              <li><a href="/es/software/">Software a medida</a></li>
+              <li><a href="/es/software/modernizacion-dotnet/">Modernización de .NET</a></li>
+              <li><a href="/es/software/integracion-quickbooks/">Integración con QuickBooks</a></li>
+              <li><a href="/es/software/crm-a-medida/">CRM a medida</a></li>
+              <li><a href="/es/software/integraciones-y-apis/">Integraciones y APIs</a></li>
+              <li><a href="/es/software/auditoria-gratuita/">Auditoría gratuita</a></li>
+            </ul>
+          </div>
+          <div class="foot-col">
+            <h2>Sagara AI Automation</h2>
+            <ul>
+              <li><a href="/es/automatizacion-ia/respuesta-a-leads/">Respuesta a leads</a></li>
+              <li><a href="/es/automatizacion-ia/recepcionista-ia/">Recepcionista con IA</a></li>
+              <li>
+                <a href="/es/automatizacion-ia/procesamiento-de-documentos/">Procesamiento de documentos</a>
+              </li>
+              <li>
+                <a href="/es/automatizacion-ia/automatizacion-de-marketing/">Automatización de marketing</a>
+              </li>
+            </ul>
+          </div>
+          <div class="foot-col">
+            <h2>CRM Steps</h2>
+            <ul>
+              <li><a href="/es/crm-steps/">Visión y acceso anticipado</a></li>
+            </ul>
+          </div>
+          <div class="foot-col">
+            <h2>Sagara Digital</h2>
+            <ul>
+              <li><a href="/es/digital/publicidad/">Publicidad digital</a></li>
+              <li><a href="/es/digital/">Generación de leads</a></li>
+              <li><a href="/es/digital/">Estrategia digital</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="foot-fine">
+          <span>
+            ©
+            <span id="year">2026</span>
+            Sagara Media Group. Todos los derechos reservados. Buford, Georgia — atendemos a todo EE. UU.
+          </span>
+          <span>
+            <a href="/es/contacto/">Contacto</a>
+            ·
+            <a href="/es/politica-de-privacidad/">Privacidad</a>
+            ·
+            <a href="/es/terminos-y-condiciones/">Términos</a>
+            ·
+            <a href="/" hreflang="en" lang="en">English</a>
+          </span>
+        </div>
+      </div>
+    </footer>
+    <script src="/assets/js/site.js?v=20261015" defer></script>
+  </body>
+</html>

@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Integración de QuickBooks con tu CRM, tienda y sistemas | Sagara Software</title>
+    <meta
+      name="description"
+      content="Conectamos QuickBooks Online con tu CRM, tienda, pagos u operaciones para que facturas, pagos y clientes se sincronicen sin captura manual."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://sagaramediagroup.com/es/software/integracion-quickbooks/" />
+    <link rel="alternate" hreflang="es" href="https://sagaramediagroup.com/es/software/integracion-quickbooks/" />
+    <link rel="alternate" hreflang="en" href="https://sagaramediagroup.com/software/quickbooks-integration/" />
+    <link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/software/quickbooks-integration/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Sagara Media Group" />
+    <meta property="og:locale" content="es_US" />
+    <meta
+      property="og:title"
+      content="Integración de QuickBooks con tu CRM, tienda y sistemas | Sagara Software"
+    />
+    <meta
+      property="og:description"
+      content="Conectamos QuickBooks Online con tu CRM, tienda, pagos u operaciones para que facturas, pagos y clientes se sincronicen sin captura manual."
+    />
+    <meta property="og:url" content="https://sagaramediagroup.com/es/software/integracion-quickbooks/" />
+    <meta property="og:image" content="https://sagaramediagroup.com/assets/img/og-default.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Integración de QuickBooks con tu CRM, tienda y sistemas | Sagara Software"
+    />
+    <meta
+      name="twitter:description"
+      content="Conectamos QuickBooks Online con tu CRM, tienda, pagos u operaciones para que facturas, pagos y clientes se sincronicen sin captura manual."
+    />
+    <meta name="twitter:image" content="https://sagaramediagroup.com/assets/img/og-default.png" />
+    <meta name="theme-color" content="#152350" />
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/site.css?v=20261015" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Integración con QuickBooks",
+        "description": "Conectamos QuickBooks Online con tu CRM, tu tienda, tu pasarela de pagos o tu sistema de operaciones para que facturas, pagos y clientes se sincronicen sin captura manual.",
+        "url": "https://sagaramediagroup.com/es/software/integracion-quickbooks/",
+        "areaServed": { "@type": "Country", "name": "United States" },
+        "availableLanguage": ["es", "en"],
+        "provider": {
+          "@type": "Organization",
+          "name": "Sagara Media Group",
+          "url": "https://sagaramediagroup.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Buford",
+            "addressRegion": "GA",
+            "addressCountry": "US"
+          }
+        },
+        "inLanguage": "es"
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Trabajan con QuickBooks Online o Desktop?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Principalmente con QuickBooks Online, a través de la API oficial de Intuit. QuickBooks Desktop también se puede integrar, pero con más limitaciones; lo evaluamos en la auditoría y te decimos si conviene."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Mi contador tiene que cambiar algo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No en su forma de trabajar. Lo que sí hacemos es definir las reglas contables con él o ella antes de programar, para que lo que llegue a QuickBooks esté bien clasificado."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué pasa si una sincronización falla?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cada operación queda registrada. El sistema reintenta automáticamente, evita duplicados y, si algo necesita revisión humana, envía una alerta en lugar de fallar en silencio."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Por qué no usar un conector tipo Zapier?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Para flujos simples y de poco volumen, un conector puede ser suficiente, y te lo diremos. Una integración a medida conviene cuando hay reglas contables, volumen, datos propios de tu negocio o necesidad de conciliación confiable."
+            }
+          }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://sagaramediagroup.com/es/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Software a medida",
+            "item": "https://sagaramediagroup.com/es/software/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Integración con QuickBooks",
+            "item": "https://sagaramediagroup.com/es/software/integracion-quickbooks/"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+    <header class="site">
+      <nav class="nav" aria-label="Principal">
+        <a class="logo" href="/es/">
+          <img src="/assets/img/logo.svg" alt="Sagara Media Group" width="122" height="32" />
+        </a>
+        <div class="nav-links" id="navLinks">
+          <a href="/es/software/" aria-current="page">Software</a>
+          <a href="/es/automatizacion-ia/">Automatización IA</a>
+          <a href="/es/crm-steps/">CRM Steps</a>
+          <a href="/es/digital/">Digital</a>
+          <a class="btn btn-primary nav-cta-mobile" href="/es/software/auditoria-gratuita/">
+            Auditoría gratuita
+          </a>
+        </div>
+        <div class="nav-right">
+          <a
+            class="lang-switch"
+            href="/software/quickbooks-integration/"
+            hreflang="en"
+            lang="en"
+            aria-label="English version"
+          >
+            EN
+          </a>
+          <a class="btn btn-primary nav-cta" href="/es/software/auditoria-gratuita/">
+            <svg
+              viewBox="0 0 24 24"
+              width="16"
+              height="16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="3" y="4" width="18" height="18" rx="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+            Auditoría gratuita
+          </a>
+          <button
+            class="nav-toggle"
+            id="navToggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="navLinks"
+            aria-label="Abrir menú"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main id="main">
+      <nav class="crumbs wrap" aria-label="Ruta">
+        <ol>
+          <li><a href="/es/">Inicio</a></li>
+          <li><a href="/es/software/">Software a medida</a></li>
+          <li><span aria-current="page">Integración con QuickBooks</span></li>
+        </ol>
+      </nav>
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <span class="unit-label">Integración con QuickBooks</span>
+            <h1>¿Tu equipo sigue pasando datos a QuickBooks a mano?</h1>
+            <p class="lede">
+              Conectamos QuickBooks con tu CRM, tu tienda en línea, tu pasarela de pagos o tu sistema de
+              operaciones para que clientes, facturas y pagos se sincronicen solos, con reglas que tu contador
+              aprueba.
+            </p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="/es/software/auditoria-gratuita/">Pedir auditoría gratuita</a>
+              <a class="btn btn-ghost" href="#como-trabajamos">Ver cómo trabajamos</a>
+            </div>
+            <p class="microcopy">
+              Trabajamos sobre la API oficial de QuickBooks Online. Para QuickBooks Desktop evaluamos el caso
+              en la auditoría.
+            </p>
+          </div>
+          <div>
+            <div class="panel">
+              <div class="panel-head">
+                <span class="dot"></span>
+                sincronización típica
+              </div>
+              <div class="panel-row good">
+                <span class="k">Cliente nuevo en el CRM</span>
+                <span class="v">→ QuickBooks</span>
+              </div>
+              <div class="panel-row good">
+                <span class="k">Trabajo cerrado u orden entregada</span>
+                <span class="v">→ factura</span>
+              </div>
+              <div class="panel-row good">
+                <span class="k">Pago en Stripe o Square</span>
+                <span class="v">→ pago aplicado</span>
+              </div>
+              <div class="panel-row good">
+                <span class="k">Factura de proveedor recibida</span>
+                <span class="v">→ bill</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="tint">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Señales de que ya es momento</h2>
+            <p>
+              Todas tienen el mismo origen: dos sistemas que no se hablan y una persona haciendo de puente.
+            </p>
+          </div>
+          <div class="features">
+            <div class="feat">
+              <h3>Doble captura</h3>
+              <p>
+                El mismo cliente, la misma factura o el mismo pago se teclea dos veces: una en tu sistema y
+                otra en QuickBooks.
+              </p>
+            </div>
+            <div class="feat">
+              <h3>Cierre de mes lento</h3>
+              <p>
+                La conciliación toma días porque los pagos del banco, la pasarela y QuickBooks no cuadran
+                solos.
+              </p>
+            </div>
+            <div class="feat">
+              <h3>Errores que aparecen tarde</h3>
+              <p>
+                Una factura con el monto equivocado o duplicada que nadie nota hasta que el cliente o tu
+                contador la señalan.
+              </p>
+            </div>
+            <div class="feat">
+              <h3>Reportes que no coinciden</h3>
+              <p>Ventas dice una cifra, QuickBooks dice otra, y nadie sabe cuál es la correcta.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Qué conectamos</h2>
+            <p>
+              Cada integración se diseña sobre tu flujo real y tu plan de cuentas, no sobre una plantilla.
+            </p>
+          </div>
+          <div class="features">
+            <div class="feat">
+              <h3>CRM y ventas</h3>
+              <p>
+                Clientes, cotizaciones aceptadas y oportunidades ganadas se convierten en clientes y facturas
+                en QuickBooks.
+              </p>
+            </div>
+            <div class="feat">
+              <h3>Tienda y pasarelas de pago</h3>
+              <p>
+                Pedidos y pagos de Stripe, Square, PayPal o tu tienda se registran y aplican a la factura
+                correcta.
+              </p>
+            </div>
+            <div class="feat">
+              <h3>Operaciones y órdenes de trabajo</h3>
+              <p>
+                Cuando un trabajo se cierra en tu sistema, la factura se genera sola con las partidas
+                correctas.
+              </p>
+            </div>
+            <div class="feat">
+              <h3>Facturas de proveedores</h3>
+              <p>
+                Combinado con nuestro procesamiento de documentos, las facturas que recibes se leen y entran
+                como bills listas para aprobar.
+              </p>
+            </div>
+            <div class="feat">
+              <h3>Reportes consolidados</h3>
+              <p>
+                Datos de QuickBooks y de tus otros sistemas en un solo tablero, para no exportar hojas de
+                cálculo cada semana.
+              </p>
+            </div>
+            <div class="feat">
+              <h3>Errores visibles, no silenciosos</h3>
+              <p>
+                Registro de cada sincronización, reintentos automáticos, prevención de duplicados y alertas
+                cuando algo necesita revisión humana.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="como-trabajamos" class="tint">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Cómo lo implementamos</h2>
+            <p>Con tu contador en la conversación desde el inicio.</p>
+          </div>
+          <ol class="steps">
+            <li class="step">
+              <div class="when">Paso 1</div>
+              <div>
+                <h3>Mapa de datos</h3>
+                <p>Qué información sale de cada sistema, qué entra a QuickBooks y en qué momento.</p>
+              </div>
+            </li>
+            <li class="step">
+              <div class="when">Paso 2</div>
+              <div>
+                <h3>Reglas contables</h3>
+                <p>
+                  Cuentas, impuestos, clases y ubicaciones definidas y aprobadas con tu contador antes de
+                  programar nada.
+                </p>
+              </div>
+            </li>
+            <li class="step">
+              <div class="when">Paso 3</div>
+              <div>
+                <h3>Integración y pruebas</h3>
+                <p>
+                  Desarrollo sobre la API de QuickBooks y pruebas en un entorno de pruebas de Intuit con datos
+                  reales anonimizados.
+                </p>
+              </div>
+            </li>
+            <li class="step">
+              <div class="when">Paso 4</div>
+              <div>
+                <h3>Producción y monitoreo</h3>
+                <p>
+                  Puesta en marcha con monitoreo de cada sincronización y soporte para cambios cuando tu
+                  operación cambie.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section class="band">
+        <div class="wrap">
+          <div class="band-grid">
+            <div>
+              <h2>Integraciones contables y bancarias en producción</h2>
+              <p class="mt-16">
+                Hemos construido sistemas contables e integraciones bancarias que mueven dinero real todos los
+                días. Sabemos que en contabilidad un error silencioso cuesta más que un error visible, y
+                diseñamos para eso.
+              </p>
+            </div>
+            <div class="tenure">
+              <div class="head">Experiencia relacionada</div>
+              <ul class="proof-list">
+                <li>Sistemas contables a medida</li>
+                <li>Integraciones bancarias</li>
+                <li>Pagos recurrentes y membresías</li>
+                <li>Plataformas MLM con comisiones y pagos</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="empezar">
+        <div class="wrap">
+          <div class="offer">
+            <h2>Cómo empezamos</h2>
+            <p class="lede">
+              Las integraciones pequeñas muchas veces se pueden cotizar con precio fijo directamente después
+              de la auditoría gratuita. El discovery pagado se reserva para integraciones con varios sistemas
+              o reglas complejas.
+            </p>
+            <div class="price-row">
+              <div class="price-box">
+                <div class="amount">$0</div>
+                <div class="tag">Auditoría: 30 minutos + resumen por escrito</div>
+              </div>
+              <div class="price-box">
+                <div class="amount">
+                  $2,500
+                  <span>– $5,000</span>
+                </div>
+                <div class="tag">Discovery técnico de 2 semanas, acreditable al proyecto</div>
+              </div>
+            </div>
+            <div class="guarantee">
+              Nada se construye sin alcance, hitos y precio fijo por escrito. Si el discovery muestra que no
+              necesitas un proyecto a medida, te lo decimos.
+            </div>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="/es/software/auditoria-gratuita/">Pedir auditoría gratuita</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="faq">
+        <div class="wrap">
+          <div class="section-head"><h2>Preguntas frecuentes</h2></div>
+          <div class="faq">
+            <details>
+              <summary>¿Trabajan con QuickBooks Online o Desktop?</summary>
+              <p>
+                Principalmente con QuickBooks Online, a través de la API oficial de Intuit. QuickBooks Desktop
+                también se puede integrar, pero con más limitaciones; lo evaluamos en la auditoría y te
+                decimos si conviene.
+              </p>
+            </details>
+            <details>
+              <summary>¿Mi contador tiene que cambiar algo?</summary>
+              <p>
+                No en su forma de trabajar. Lo que sí hacemos es definir las reglas contables con él o ella
+                antes de programar, para que lo que llegue a QuickBooks esté bien clasificado.
+              </p>
+            </details>
+            <details>
+              <summary>¿Qué pasa si una sincronización falla?</summary>
+              <p>
+                Cada operación queda registrada. El sistema reintenta automáticamente, evita duplicados y, si
+                algo necesita revisión humana, envía una alerta en lugar de fallar en silencio.
+              </p>
+            </details>
+            <details>
+              <summary>¿Por qué no usar un conector tipo Zapier?</summary>
+              <p>
+                Para flujos simples y de poco volumen, un conector puede ser suficiente, y te lo diremos. Una
+                integración a medida conviene cuando hay reglas contables, volumen, datos propios de tu
+                negocio o necesidad de conciliación confiable.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="tint">
+        <div class="wrap">
+          <div class="section-head"><h2>Lo que suele venir después</h2></div>
+          <div class="next-links">
+            <a href="/es/automatizacion-ia/procesamiento-de-documentos/">
+              <span class="q">¿Las facturas de proveedores llegan en PDF o foto?</span>
+              <span class="to">Procesamiento de documentos</span>
+            </a>
+            <a href="/es/software/integraciones-y-apis/">
+              <span class="q">¿Además hay que conectar pagos, bancos u otros SaaS?</span>
+              <span class="to">Integraciones y APIs</span>
+            </a>
+            <a href="/es/software/crm-a-medida/">
+              <span class="q">¿Tu CRM no refleja cómo vendes?</span>
+              <span class="to">CRM a medida</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div class="foot-brand">
+            <img src="/assets/img/logo.svg" alt="Sagara Media Group" width="107" height="28" loading="lazy" />
+            <p>
+              Resolvemos problemas operativos de pequeñas y medianas empresas con IA, automatización y
+              software a medida.
+            </p>
+          </div>
+          <div class="foot-col">
+            <h2>Sagara Software</h2>
+            <ul>
+              <li><a href="/es/software/">Software a medida</a></li>
+              <li><a href="/es/software/modernizacion-dotnet/">Modernización de .NET</a></li>
+              <li><a href="/es/software/integracion-quickbooks/">Integración con QuickBooks</a></li>
+              <li><a href="/es/software/crm-a-medida/">CRM a medida</a></li>
+              <li><a href="/es/software/integraciones-y-apis/">Integraciones y APIs</a></li>
+              <li><a href="/es/software/auditoria-gratuita/">Auditoría gratuita</a></li>
+            </ul>
+          </div>
+          <div class="foot-col">
+            <h2>Sagara AI Automation</h2>
+            <ul>
+              <li><a href="/es/automatizacion-ia/respuesta-a-leads/">Respuesta a leads</a></li>
+              <li><a href="/es/automatizacion-ia/recepcionista-ia/">Recepcionista con IA</a></li>
+              <li>
+                <a href="/es/automatizacion-ia/procesamiento-de-documentos/">Procesamiento de documentos</a>
+              </li>
+              <li>
+                <a href="/es/automatizacion-ia/automatizacion-de-marketing/">Automatización de marketing</a>
+              </li>
+            </ul>
+          </div>
+          <div class="foot-col">
+            <h2>CRM Steps</h2>
+            <ul>
+              <li><a href="/es/crm-steps/">Visión y acceso anticipado</a></li>
+            </ul>
+          </div>
+          <div class="foot-col">
+            <h2>Sagara Digital</h2>
+            <ul>
+              <li><a href="/es/digital/publicidad/">Publicidad digital</a></li>
+              <li><a href="/es/digital/">Generación de leads</a></li>
+              <li><a href="/es/digital/">Estrategia digital</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="foot-fine">
+          <span>
+            ©
+            <span id="year">2026</span>
+            Sagara Media Group. Todos los derechos reservados. Buford, Georgia — atendemos a todo EE. UU.
+          </span>
+          <span>
+            <a href="/es/contacto/">Contacto</a>
+            ·
+            <a href="/es/politica-de-privacidad/">Privacidad</a>
+            ·
+            <a href="/es/terminos-y-condiciones/">Términos</a>
+            ·
+            <a href="/" hreflang="en" lang="en">English</a>
+          </span>
+        </div>
+      </div>
+    </footer>
+    <script src="/assets/js/site.js?v=20261015" defer></script>
+  </body>
+</html>

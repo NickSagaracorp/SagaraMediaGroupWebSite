@@ -1,0 +1,12 @@
+{
+  "name": "sagaramediagroup",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "check": "python3 scripts/check_seo.py",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.54.0"
+  }
+}

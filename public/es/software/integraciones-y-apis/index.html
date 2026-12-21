@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Desarrollo de APIs e integración de sistemas, pagos y SaaS | Sagara Software</title>
+    <meta
+      name="description"
+      content="Conectamos tus aplicaciones, pasarelas de pago, bancos y herramientas SaaS con APIs documentadas, reintentos y monitoreo para que tus sistemas trabajen juntos."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://sagaramediagroup.com/es/software/integraciones-y-apis/" />
+    <link rel="alternate" hreflang="es" href="https://sagaramediagroup.com/es/software/integraciones-y-apis/" />
+    <link rel="alternate" hreflang="en" href="https://sagaramediagroup.com/software/api-integration/" />
+    <link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/software/api-integration/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Sagara Media Group" />
+    <meta property="og:locale" content="es_US" />
+    <meta
+      property="og:title"
+      content="Desarrollo de APIs e integración de sistemas, pagos y SaaS | Sagara Software"
+    />
+    <meta
+      property="og:description"
+      content="Conectamos tus aplicaciones, pasarelas de pago, bancos y herramientas SaaS con APIs documentadas, reintentos y monitoreo para que tus sistemas trabajen juntos."
+    />
+    <meta property="og:url" content="https://sagaramediagroup.com/es/software/integraciones-y-apis/" />
+    <meta property="og:image" content="https://sagaramediagroup.com/assets/img/og-default.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Desarrollo de APIs e integración de sistemas, pagos y SaaS | Sagara Software"
+    />
+    <meta
+      name="twitter:description"
+      content="Conectamos tus aplicaciones, pasarelas de pago, bancos y herramientas SaaS con APIs documentadas, reintentos y monitoreo para que tus sistemas trabajen juntos."
+    />
+    <meta name="twitter:image" content="https://sagaramediagroup.com/assets/img/og-default.png" />
+    <meta name="theme-color" content="#152350" />
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/site.css?v=20261015" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Desarrollo de APIs e integración de sistemas",
+        "description": "Conectamos tus aplicaciones, pasarelas de pago, bancos y herramientas SaaS con APIs documentadas, reintentos y monitoreo para que tus sistemas trabajen juntos.",
+        "url": "https://sagaramediagroup.com/es/software/integraciones-y-apis/",
+        "areaServed": { "@type": "Country", "name": "United States" },
+        "availableLanguage": ["es", "en"],
+        "provider": {
+          "@type": "Organization",
+          "name": "Sagara Media Group",
+          "url": "https://sagaramediagroup.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Buford",
+            "addressRegion": "GA",
+            "addressCountry": "US"
+          }
+        },
+        "inLanguage": "es"
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cuándo basta con Zapier o n8n y cuándo conviene una integración a medida?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Para flujos simples y de poco volumen, una herramienta de automatización puede ser suficiente, y también las implementamos. Una integración a medida conviene cuando hay volumen, reglas de negocio, datos sensibles o necesidad de monitoreo confiable."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Manejan datos de tarjetas de crédito?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Diseñamos las integraciones para que los datos de tarjeta los procese la pasarela mediante tokenización y no pasen por tus servidores, lo que reduce tu alcance de cumplimiento PCI."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué pasa si el proveedor cambia su API?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cada integración tiene monitoreo y registro de errores, así que un cambio se detecta de inmediato. Con el retainer de soporte, la actualización corre por nuestra cuenta."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Entregan documentación?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Las APIs se documentan con OpenAPI y cada integración incluye su mapa de datos y su guía de operación."
+            }
+          }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://sagaramediagroup.com/es/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Software a medida",
+            "item": "https://sagaramediagroup.com/es/software/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Integraciones y APIs",
+            "item": "https://sagaramediagroup.com/es/software/integraciones-y-apis/"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+    <header class="site">
+      <nav class="nav" aria-label="Principal">
+        <a class="logo" href="/es/">
+          <img src="/assets/img/logo.svg" alt="Sagara Media Group" width="122" height="32" />
+        </a>
+        <div class="nav-links" id="navLinks">
+          <a href="/es/software/" aria-current="page">Software</a>
+          <a href="/es/automatizacion-ia/">Automatización IA</a>
+          <a href="/es/crm-steps/">CRM Steps</a>
+          <a href="/es/digital/">Digital</a>
+          <a class="btn btn-primary nav-cta-mobile" href="/es/software/auditoria-gratuita/">
+            Auditoría gratuita
+          </a>
+        </div>
+        <div class="nav-right">
+          <a
+            class="lang-switch"
+            href="/software/api-integration/"
+            hreflang="en"
+            lang="en"
+            aria-label="English version"
+          >
+            EN
+          </a>
+          <a class="btn btn-primary nav-cta" href="/es/software/auditoria-gratuita/">
+            <svg
+              viewBox="0 0 24 24"
+              width="16"
+              height="16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="3" y="4" width="18" height="18" rx="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+            Auditoría gratuita
+          </a>
+          <button
+            class="nav-toggle"
+            id="navToggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="navLinks"
+            aria-label="Abrir menú"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main id="main">
+      <nav class="crumbs wrap" aria-label="Ruta">
+        <ol>
+          <li><a href="/es/">Inicio</a></li>
+          <li><a href="/es/software/">Software a medida</a></li>
+          <li><span aria-current="page">Integraciones y APIs</span></li>
+        </ol>
+      </nav>
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <span class="unit-label">Integraciones y APIs</span>
+            <h1>Tus sistemas no se hablan, y alguien de tu equipo hace de puente copiando datos.</h1>
+            <p class="lede">
+              Diseñamos APIs e integraciones entre tus aplicaciones, pasarelas de pago, bancos y herramientas
+              SaaS, con registro de errores y monitoreo para que no fallen en silencio.
+            </p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="/es/software/auditoria-gratuita/">Pedir auditoría gratuita</a>
+              <a class="btn btn-ghost" href="#como-trabajamos">Ver cómo trabajamos</a>
+            </div>
+          </div>
+          <div>
+            <div class="panel">
+              <div class="panel-head">
+                <span class="dot"></span>
+                integración / estado
+              </div>
+              <div class="panel-row bad">
+                <span class="k">Exportar CSV y pegar en otro sistema</span>
+                <span class="v">manual</span>
+              </div>
+              <div class="panel-row good">
+                <span class="k">Sincronización con reintentos</span>
+                <span class="v">automática</span>
+              </div>
+              <div class="panel-row good">
+                <span class="k">Errores</span>
+                <span class="v">con alerta</span>
+              </div>
+              <div class="panel-row good">
+                <span class="k">Documentación</span>
+                <span class="v">OpenAPI</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="tint">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Señales de que ya es momento</h2>
+            <p>
+              Cada paso manual entre dos sistemas es un punto de falla, y suele fallar en el peor momento.
+            </p>
+          </div>
+          <div class="features">
+            <div class="feat">
+              <h3>Copiar y pegar como proceso</h3>
+              <p>Alguien exporta de un sistema e importa en otro cada día o cada semana.</p>
+            </div>
+            <div class="feat">
+              <h3>Varias herramientas, ningún dato confiable</h3>
+              <p>Tienes CRM, tienda, contabilidad y operaciones, y cada una cuenta una historia distinta.</p>
+            </div>
+            <div class="feat">
+              <h3>Integraciones que se rompen solas</h3>
+              <p>
+                Un script o un Zap que alguien armó hace años deja de funcionar y nadie se entera hasta que
+                falta información.
+              </p>
+            </div>
+            <div class="feat">
+              <h3>No puedes conectar lo que necesitas</h3>
+              <p>
+                El proveedor no tiene conector, o tu sistema propio no tiene API para que otros se conecten.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Qué construimos</h2>
+            <p>Integraciones pensadas para durar, con las prácticas que un sistema crítico necesita.</p>
+          </div>
+          <div class="features">
+            <div class="feat">
+              <h3>APIs propias</h3>
+              <p>
+                APIs REST documentadas con OpenAPI para que tu sistema pueda hablar con cualquier otro, hoy y
+                en el futuro.
+              </p>
+            </div>
+            <div class="feat">
+              <h3>Integración de pagos</h3>
+              <p>
+                Stripe, Square, PayPal, Authorize.Net y pagos recurrentes, diseñados para que los datos de
+                tarjeta los maneje la pasarela mediante tokenización.
+              </p>
+            </div>
+            <div class="feat">
+              <h3>Integraciones bancarias</h3>
+              <p>Conciliación, movimientos y pagos conectados a tus sistemas internos.</p>
+            </div>
+            <div class="feat">
+              <h3>SaaS y herramientas de negocio</h3>
+              <p>
+                HubSpot, Salesforce, Shopify, QuickBooks, Google Workspace, Microsoft 365 y las APIs que uses.
+              </p>
+            </div>
+            <div class="feat">
+              <h3>Webhooks y sincronización</h3>
+              <p>
+                Eventos en tiempo real en lugar de exportaciones programadas, con prevención de duplicados.
+              </p>
+            </div>
+            <div class="feat">
+              <h3>Reemplazo de integraciones frágiles</h3>
+              <p>
+                Scripts, macros o automatizaciones que crecieron demasiado, rehechos con registro, reintentos
+                y alertas.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="como-trabajamos" class="tint">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Cómo lo hacemos</h2>
+            <p>Primero el flujo de datos, después el código.</p>
+          </div>
+          <ol class="steps">
+            <li class="step">
+              <div class="when">Paso 1</div>
+              <div>
+                <h3>Mapa de sistemas</h3>
+                <p>
+                  Qué sistemas tienes, qué datos viven en cada uno y cuál es la fuente de verdad para cada
+                  dato.
+                </p>
+              </div>
+            </li>
+            <li class="step">
+              <div class="when">Paso 2</div>
+              <div>
+                <h3>Diseño de la integración</h3>
+                <p>Contratos de API, eventos, manejo de errores y seguridad definidos antes de programar.</p>
+              </div>
+            </li>
+            <li class="step">
+              <div class="when">Paso 3</div>
+              <div>
+                <h3>Construcción y pruebas</h3>
+                <p>Desarrollo con pruebas automatizadas y entornos de prueba de cada proveedor.</p>
+              </div>
+            </li>
+            <li class="step">
+              <div class="when">Paso 4</div>
+              <div>
+                <h3>Monitoreo y soporte</h3>
+                <p>Registros, alertas y un tablero de estado para saber que todo sigue sincronizando.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section class="band">
+        <div class="wrap">
+          <div class="band-grid">
+            <div>
+              <h2>Integraciones que mueven dinero y datos reales</h2>
+              <p class="mt-16">
+                Integraciones bancarias, pagos recurrentes, sistemas contables y plataformas con miles de
+                transacciones. Sabemos que una integración no termina cuando funciona la primera vez, sino
+                cuando sigue funcionando el día que el proveedor cambia algo.
+              </p>
+            </div>
+            <div class="tenure">
+              <div class="head">Experiencia relacionada</div>
+              <ul class="proof-list">
+                <li>Integraciones bancarias</li>
+                <li>Pagos recurrentes y membresías</li>
+                <li>Firebase y SQL Server</li>
+                <li>Plataformas MLM con comisiones</li>
+                <li>Sistemas contables</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="empezar">
+        <div class="wrap">
+          <div class="offer">
+            <h2>Cómo empezamos</h2>
+            <p class="lede">
+              La auditoría gratuita identifica qué integraciones te dan más retorno. Las integraciones
+              acotadas muchas veces se cotizan con precio fijo sin necesidad de discovery pagado.
+            </p>
+            <div class="price-row">
+              <div class="price-box">
+                <div class="amount">$0</div>
+                <div class="tag">Auditoría: 30 minutos + resumen por escrito</div>
+              </div>
+              <div class="price-box">
+                <div class="amount">
+                  $2,500
+                  <span>– $5,000</span>
+                </div>
+                <div class="tag">Discovery técnico de 2 semanas, acreditable al proyecto</div>
+              </div>
+            </div>
+            <div class="guarantee">
+              Nada se construye sin alcance, hitos y precio fijo por escrito. Si el discovery muestra que no
+              necesitas un proyecto a medida, te lo decimos.
+            </div>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="/es/software/auditoria-gratuita/">Pedir auditoría gratuita</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="faq">
+        <div class="wrap">
+          <div class="section-head"><h2>Preguntas frecuentes</h2></div>
+          <div class="faq">
+            <details>
+              <summary>¿Cuándo basta con Zapier o n8n y cuándo conviene una integración a medida?</summary>
+              <p>
+                Para flujos simples y de poco volumen, una herramienta de automatización puede ser suficiente,
+                y también las implementamos. Una integración a medida conviene cuando hay volumen, reglas de
+                negocio, datos sensibles o necesidad de monitoreo confiable.
+              </p>
+            </details>
+            <details>
+              <summary>¿Manejan datos de tarjetas de crédito?</summary>
+              <p>
+                Diseñamos las integraciones para que los datos de tarjeta los procese la pasarela mediante
+                tokenización y no pasen por tus servidores, lo que reduce tu alcance de cumplimiento PCI.
+              </p>
+            </details>
+            <details>
+              <summary>¿Qué pasa si el proveedor cambia su API?</summary>
+              <p>
+                Cada integración tiene monitoreo y registro de errores, así que un cambio se detecta de
+                inmediato. Con el retainer de soporte, la actualización corre por nuestra cuenta.
+              </p>
+            </details>
+            <details>
+              <summary>¿Entregan documentación?</summary>
+              <p>
+                Sí. Las APIs se documentan con OpenAPI y cada integración incluye su mapa de datos y su guía
+                de operación.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="tint">
+        <div class="wrap">
+          <div class="section-head"><h2>Lo que suele venir después</h2></div>
+          <div class="next-links">
+            <a href="/es/software/modernizacion-dotnet/">
+              <span class="q">¿El sistema que hay que integrar es una aplicación .NET vieja?</span>
+              <span class="to">Modernización de .NET</span>
+            </a>
+            <a href="/es/software/integracion-quickbooks/">
+              <span class="q">¿La integración más urgente es con tu contabilidad?</span>
+              <span class="to">Integración con QuickBooks</span>
+            </a>
+            <a href="/es/software/crm-a-medida/">
+              <span class="q">¿Quieres un CRM que ya venga conectado a todo?</span>
+              <span class="to">CRM a medida</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div class="foot-brand">
+            <img src="/assets/img/logo.svg" alt="Sagara Media Group" width="107" height="28" loading="lazy" />
+            <p>
+              Resolvemos problemas operativos de pequeñas y medianas empresas con IA, automatización y
+              software a medida.
+            </p>
+          </div>
+          <div class="foot-col">
+            <h2>Sagara Software</h2>
+            <ul>
+              <li><a href="/es/software/">Software a medida</a></li>
+              <li><a href="/es/software/modernizacion-dotnet/">Modernización de .NET</a></li>
+              <li><a href="/es/software/integracion-quickbooks/">Integración con QuickBooks</a></li>
+              <li><a href="/es/software/crm-a-medida/">CRM a medida</a></li>
+              <li><a href="/es/software/integraciones-y-apis/">Integraciones y APIs</a></li>
+              <li><a href="/es/software/auditoria-gratuita/">Auditoría gratuita</a></li>
+            </ul>
+          </div>
+          <div class="foot-col">
+            <h2>Sagara AI Automation</h2>
+            <ul>
+              <li><a href="/es/automatizacion-ia/respuesta-a-leads/">Respuesta a leads</a></li>
+              <li><a href="/es/automatizacion-ia/recepcionista-ia/">Recepcionista con IA</a></li>
+              <li>
+                <a href="/es/automatizacion-ia/procesamiento-de-documentos/">Procesamiento de documentos</a>
+              </li>
+              <li>
+                <a href="/es/automatizacion-ia/automatizacion-de-marketing/">Automatización de marketing</a>
+              </li>
+            </ul>
+          </div>
+          <div class="foot-col">
+            <h2>CRM Steps</h2>
+            <ul>
+              <li><a href="/es/crm-steps/">Visión y acceso anticipado</a></li>
+            </ul>
+          </div>
+          <div class="foot-col">
+            <h2>Sagara Digital</h2>
+            <ul>
+              <li><a href="/es/digital/publicidad/">Publicidad digital</a></li>
+              <li><a href="/es/digital/">Generación de leads</a></li>
+              <li><a href="/es/digital/">Estrategia digital</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="foot-fine">
+          <span>
+            ©
+            <span id="year">2026</span>
+            Sagara Media Group. Todos los derechos reservados. Buford, Georgia — atendemos a todo EE. UU.
+          </span>
+          <span>
+            <a href="/es/contacto/">Contacto</a>
+            ·
+            <a href="/es/politica-de-privacidad/">Privacidad</a>
+            ·
+            <a href="/es/terminos-y-condiciones/">Términos</a>
+            ·
+            <a href="/" hreflang="en" lang="en">English</a>
+          </span>
+        </div>
+      </div>
+    </footer>
+    <script src="/assets/js/site.js?v=20261015" defer></script>
+  </body>
+</html>
