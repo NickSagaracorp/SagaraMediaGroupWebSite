@@ -42,6 +42,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/assets/css/site.css?v=20261015" />
+    <link rel="stylesheet" href="/assets/css/receptionist.css?v=20261221" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -51,17 +52,7 @@
         "url": "https://sagaramediagroup.com/ai-automation/ai-receptionist/",
         "areaServed": { "@type": "Country", "name": "United States" },
         "availableLanguage": ["es", "en"],
-        "provider": {
-          "@type": "Organization",
-          "name": "Sagara Media Group",
-          "url": "https://sagaramediagroup.com",
-          "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Buford",
-            "addressRegion": "GA",
-            "addressCountry": "US"
-          }
-        },
+        "provider": { "@id": "https://sagaramediagroup.com/#organization" },
         "inLanguage": "en",
         "offers": {
           "@type": "AggregateOffer",
@@ -94,53 +85,61 @@
       }
     </script>
     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "inLanguage": "en",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What does the AI receptionist do?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "An AI voice agent answers every call to your business, books appointments, and transfers what is urgent. It is live 24/7, in English and Spanish."
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "en",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I keep my current phone number?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We connect your existing number, or provide a new one if you prefer to keep them separate."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does setup take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "About a week. We train the agent on your services, hours, and pricing, you listen to it, and then it goes live."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens with a call it can't handle?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Urgent calls and anything outside the script are transferred to your cell, or a message is taken so you can call back."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it speak Spanish?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The same agent handles calls in English and Spanish."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will callers know they're talking to an AI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The greeting is yours to decide. We recommend having it introduce itself as your virtual assistant."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Am I locked into a contract?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It's month to month and you can cancel anytime. In the first two weeks, if you don't see the difference, we part ways."
+            }
+          }
+        ]
       }
-    },
-    {
-      "@type": "Question",
-      "name": "How long does setup take?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The published offer is set up in a week, around your business, your hours, and your real pricing."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much does the AI receptionist cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "One-time setup is $1,500–$4,000, based on the flows you need. Maintenance plus included minutes is $300–$800 per month."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What if I do not notice a difference?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "If you do not notice the difference in answered calls within the first two weeks, we part ways. No penalty, no fine print."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I hear it before I buy?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. The page includes a demo line you can call."
-      }
-    }
-  ]
-}
     </script>
   </head>
   <body>
@@ -224,33 +223,265 @@
         </ol>
       </nav>
 
-      <section class="hero">
+      <section class="hero rx-hero">
         <div class="wrap hero-grid">
           <div>
-            <span class="unit-label">AI receptionist</span>
-            <h1>How many customers are calling you right now… while nobody picks up?</h1>
+            <span class="unit-label">AI receptionist for small businesses</span>
+            <h1>Every call answered. <span class="rx-accent">Even when you can't.</span></h1>
             <p class="lede">
               Every call that goes to voicemail is an appointment booked by someone else. Your AI receptionist
-              answers on the first ring, books the job, and only transfers what's urgent. 24 hours a day, 365
-              days a year.
+              answers on the first ring, books the job, and only transfers what's urgent.
             </p>
             <div class="cta-row">
-              <a class="btn btn-primary" href="#offer">Get my line running this week</a>
-              <a class="btn btn-ghost" href="tel:+18005550142">Call and hear it yourself</a>
+              <a class="btn btn-primary" href="tel:+14706939464">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z" />
+                </svg>
+                Call the demo line
+              </a>
+              <a class="btn btn-ghost" href="/contact/?s=ai-receptionist">Book my setup</a>
             </div>
             <p class="microcopy">No long contracts. Cancel anytime.</p>
           </div>
-          <div>
-            <div class="panel">
-              <div class="panel-head">
-                <span class="dot"></span>
-                Live demo line
+          <div class="rx-demo">
+            <div class="rx-demo-label">
+              <span class="rx-live" aria-hidden="true"></span>
+              Live demo line
+            </div>
+            <a class="rx-demo-phone" href="tel:+14706939464">(470) 693-9464</a>
+            <p class="rx-demo-note">
+              Call it right now. You'll talk to the same agent that will answer your business phone. Not a
+              recording — a real, live conversation.
+            </p>
+            <div class="rx-qr">
+              <img
+                src="/assets/img/receptionist-qr.svg"
+                width="96"
+                height="96"
+                alt="QR code to call (470) 693-9464"
+              />
+              <p>On a computer? Scan to dial from your phone.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="rx-stats" aria-label="Service highlights">
+        <div class="rx-stats-track">
+          <div class="rx-stat"><b>24/7</b><span>answering, every day of the year</span></div>
+          <div class="rx-stat"><b>1st ring</b><span>no hold music, no voicemail</span></div>
+          <div class="rx-stat"><b>1 week</b><span>from kickoff to a live line</span></div>
+          <div class="rx-stat"><b>EN + ES</b><span>one agent, both languages</span></div>
+          <div class="rx-stat"><b>2 weeks</b><span>to see the difference, or we part ways</span></div>
+          <div class="rx-stat"><b>0</b><span>long-term contracts</span></div>
+          <div class="rx-stat" aria-hidden="true"><b>24/7</b><span>answering, every day of the year</span></div>
+          <div class="rx-stat" aria-hidden="true"><b>1st ring</b><span>no hold music, no voicemail</span></div>
+          <div class="rx-stat" aria-hidden="true"><b>1 week</b><span>from kickoff to a live line</span></div>
+          <div class="rx-stat" aria-hidden="true"><b>EN + ES</b><span>one agent, both languages</span></div>
+          <div class="rx-stat" aria-hidden="true"><b>2 weeks</b><span>to see the difference, or we part ways</span></div>
+          <div class="rx-stat" aria-hidden="true"><b>0</b><span>long-term contracts</span></div>
+        </div>
+      </div>
+
+      <section id="capabilities">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="rx-kicker">What it does</p>
+            <h2>Everything a great receptionist does. At 3 a.m. too.</h2>
+          </div>
+          <div class="rx-cards">
+            <article class="rx-card">
+              <div class="n">01</div>
+              <h3>Answers on the first ring</h3>
+              <p>No voicemail, no hold music. Every caller gets a real conversation the moment they dial, day or night.</p>
+            </article>
+            <article class="rx-card">
+              <div class="n">02</div>
+              <h3>Books the appointment</h3>
+              <p>Checks your availability and puts the job straight into your calendar while the customer is still on the line.</p>
+            </article>
+            <article class="rx-card">
+              <div class="n">03</div>
+              <h3>Transfers what's urgent</h3>
+              <p>Emergencies and the calls you choose go to your cell instantly. Everything else is handled without interrupting you.</p>
+            </article>
+            <article class="rx-card">
+              <div class="n">04</div>
+              <h3>Speaks English and Spanish</h3>
+              <p>The same agent switches language with the caller, so you never lose a customer to a language barrier.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="tint">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="rx-kicker">How it works</p>
+            <h2>Three steps. No tech headaches.</h2>
+          </div>
+          <div class="rx-split">
+            <ol class="rx-steps">
+              <li class="rx-step">
+                <div class="num">I</div>
+                <div>
+                  <div class="when">Week 1</div>
+                  <h3>We set up your line</h3>
+                  <p>We connect your existing number or provide a new one, and train the agent on your services, hours, and pricing.</p>
+                </div>
+              </li>
+              <li class="rx-step">
+                <div class="num">II</div>
+                <div>
+                  <div class="when">Every call</div>
+                  <h3>The agent answers and handles it</h3>
+                  <p>Books appointments straight into your calendar, answers common questions, and transfers urgent calls to your cell instantly.</p>
+                </div>
+              </li>
+              <li class="rx-step">
+                <div class="num">III</div>
+                <div>
+                  <div class="when">Every week</div>
+                  <h3>You review, we tune</h3>
+                  <p>You get a weekly summary of calls and bookings. We adjust the script together based on what we hear.</p>
+                </div>
+              </li>
+            </ol>
+            <div class="rx-call" data-call>
+              <div class="rx-call-head">
+                <span>Incoming call · 7:12 pm</span>
+                <span class="rx-status"><span class="rx-live" aria-hidden="true"></span>Live</span>
               </div>
-              <div class="panel-big"><a href="tel:+18005550142">(800)&nbsp;555&#8209;0142</a></div>
-              <p class="panel-note">
-                Call it right now. You'll talk to the same agent that will answer your business phone. Not a
-                recording — a real, live conversation.
-              </p>
+              <ol class="rx-call-lines" aria-live="polite">
+                <li class="rx-call-line agent">
+                  <span class="rx-who">Agent</span>
+                  <p>Thanks for calling Ridgeline Plumbing. How can I help you tonight?</p>
+                </li>
+                <li class="rx-call-line caller">
+                  <span class="rx-who">Caller</span>
+                  <p>Hi, my water heater stopped working. Can someone come take a look?</p>
+                </li>
+                <li class="rx-call-line agent">
+                  <span class="rx-who">Agent</span>
+                  <p>I'm sorry about that. Is there any leaking, or is it just not heating?</p>
+                </li>
+                <li class="rx-call-line caller">
+                  <span class="rx-who">Caller</span>
+                  <p>No leak, just no hot water.</p>
+                </li>
+                <li class="rx-call-line agent">
+                  <span class="rx-who">Agent</span>
+                  <p>Got it. I have tomorrow at 8:30 am or 1:00 pm. Which works better?</p>
+                </li>
+                <li class="rx-call-line caller">
+                  <span class="rx-who">Caller</span>
+                  <p>8:30 is perfect.</p>
+                </li>
+                <li class="rx-call-line agent">
+                  <span class="rx-who">Agent</span>
+                  <p>You're booked for 8:30 tomorrow. I'll text you a confirmation right now.</p>
+                </li>
+              </ol>
+              <div class="rx-call-foot">
+                <span class="rx-outcome">✓ Appointment booked · Added to calendar · Owner notified</span>
+                <button class="rx-replay" type="button" hidden>Replay call</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap rx-split">
+          <div>
+            <div class="section-head">
+              <p class="rx-kicker">Coverage</p>
+              <h2>Open by default.</h2>
+              <p>You closed at 5. The customer with the emergency calls at 7. The business that answers gets the job — make sure it's yours.</p>
+            </div>
+            <dl class="rx-cover-stats">
+              <div>
+                <dd>24</dd>
+                <dt>Hours a day</dt>
+              </div>
+              <div>
+                <dd>365</dd>
+                <dt>Days a year</dt>
+              </div>
+              <div>
+                <dd>1st</dd>
+                <dt>Ring pickup</dt>
+              </div>
+            </dl>
+          </div>
+          <div class="rx-cover">
+            <div class="rx-cover-head">
+              <span>Your phone line</span>
+              <span class="rx-status"><span class="rx-live" aria-hidden="true"></span>All covered</span>
+            </div>
+            <ul>
+              <li><span class="when">8 am – 5 pm</span><span class="res">● Answered</span><span class="sit">Business hours, lines busy</span></li>
+              <li><span class="when">On the job</span><span class="res">● Answered</span><span class="sit">Hands full, phone ringing</span></li>
+              <li><span class="when">5 pm – 8 am</span><span class="res">● Answered</span><span class="sit">After hours</span></li>
+              <li><span class="when">Sat – Sun</span><span class="res">● Answered</span><span class="sit">Weekends</span></li>
+              <li><span class="when">Holidays</span><span class="res">● Answered</span><span class="sit">Office closed</span></li>
+              <li><span class="when">Any time</span><span class="res">● Transferred</span><span class="sit">Emergency call</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="rx-report">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="rx-kicker">Weekly summary</p>
+            <h2>Results you can count.</h2>
+            <p>Every week you get a plain summary of what came in and what happened with it. No dashboards to learn.</p>
+          </div>
+          <div class="rx-report-box">
+            <div class="rx-report-note">Sample report · illustrative numbers</div>
+            <dl class="rx-report-stats">
+              <div><dd>47</dd><dt>Calls answered</dt></div>
+              <div><dd>19</dd><dt>Appointments booked</dt></div>
+              <div><dd>21</dd><dt>After-hours calls</dt></div>
+              <div><dd>4</dd><dt>Urgent transfers</dt></div>
+            </dl>
+            <div class="rx-recent">
+              <h3>Recent calls</h3>
+              <ul>
+                <li><span class="time">Mon 7:12 pm</span><span class="tag">Booked</span><span class="sum">Water heater not heating</span></li>
+                <li><span class="time">Tue 12:40 pm</span><span class="tag">Answered</span><span class="sum">Asked about service area and pricing</span></li>
+                <li><span class="time">Wed 6:05 am</span><span class="tag">Transferred</span><span class="sum">Burst pipe, water on the floor</span></li>
+                <li><span class="time">Thu 9:30 pm</span><span class="tag">Booked</span><span class="sum">Reschedule Friday visit</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <div class="section-head">
+            <p class="rx-kicker">Integrations</p>
+            <h2>Works with what you already use.</h2>
+            <p>Calls, bookings, and follow-ups land in the tools your business runs on today.</p>
+          </div>
+          <div class="rx-marquee">
+            <div class="rx-marquee-track">
+              <div class="rx-int"><strong>CRM Steps</strong><span>CRM</span></div>
+              <div class="rx-int"><strong>Google Calendar</strong><span>Calendar</span></div>
+              <div class="rx-int"><strong>Outlook</strong><span>Calendar</span></div>
+              <div class="rx-int"><strong>Cal.com</strong><span>Scheduling</span></div>
+              <div class="rx-int"><strong>SMS</strong><span>Confirmations</span></div>
+              <div class="rx-int"><strong>Email</strong><span>Summaries</span></div>
+              <div class="rx-int"><strong>Your number</strong><span>Phone</span></div>
+              <div class="rx-int" aria-hidden="true"><strong>CRM Steps</strong><span>CRM</span></div>
+              <div class="rx-int" aria-hidden="true"><strong>Google Calendar</strong><span>Calendar</span></div>
+              <div class="rx-int" aria-hidden="true"><strong>Outlook</strong><span>Calendar</span></div>
+              <div class="rx-int" aria-hidden="true"><strong>Cal.com</strong><span>Scheduling</span></div>
+              <div class="rx-int" aria-hidden="true"><strong>SMS</strong><span>Confirmations</span></div>
+              <div class="rx-int" aria-hidden="true"><strong>Email</strong><span>Summaries</span></div>
+              <div class="rx-int" aria-hidden="true"><strong>Your number</strong><span>Phone</span></div>
             </div>
           </div>
         </div>
@@ -259,110 +490,137 @@
       <section class="tint">
         <div class="wrap">
           <div class="section-head">
-            <h2>The phone you're not answering is costing you money every single day</h2>
-            <p>This isn't hype. It's simple arithmetic, and you've probably already felt it.</p>
+            <p class="rx-kicker">Trust</p>
+            <h2>You stay in control.</h2>
+            <p>The agent works from your rules. You decide what it says, what it books, and when a person takes over.</p>
           </div>
-          <div class="stat-rows">
-            <div class="stat-row">
-              <div class="big">7:00 pm</div>
-              <div>
-                <h3>The after-hours call</h3>
-                <p>
-                  You closed at 5. The customer with the emergency calls at 7, and the business down the
-                  street answers, not you.
-                </p>
-              </div>
-            </div>
-            <div class="stat-row">
-              <div class="big">On the job</div>
-              <div>
-                <h3>The mid-job call</h3>
-                <p>
-                  Your hands are full: on the roof, under a car, with a patient. The phone rings and rings.
-                  Nobody picks up.
-                </p>
-              </div>
-            </div>
-            <div class="stat-row">
-              <div class="big">“Later”</div>
-              <div>
-                <h3>The “I'll call back later”</h3>
-                <p>
-                  By the time you return the call, they've hired someone else. Not because they were cheaper:
-                  because they answered first.
-                </p>
-              </div>
-            </div>
+          <div class="rx-trust">
+            <article>
+              <h3>Urgent calls reach a human</h3>
+              <p>You define what counts as urgent. Those calls ring your cell immediately instead of waiting in a queue.</p>
+            </article>
+            <article>
+              <h3>Your script, your pricing</h3>
+              <p>The agent is trained on your services, hours, and real prices. Nothing goes live until you've heard it.</p>
+            </article>
+            <article>
+              <h3>A summary every week</h3>
+              <p>You see what came in and what was booked, and we tune the script together based on real calls.</p>
+            </article>
+            <article>
+              <h3>No long contracts</h3>
+              <p>Month to month. If it isn't earning its keep, you cancel. No penalty, no fine print.</p>
+            </article>
           </div>
         </div>
       </section>
 
-      <section id="how-it-works">
-        <div class="wrap">
-          <div class="section-head"><h2>How it works, without the tech headaches</h2></div>
-          <ol class="steps">
-            <li class="step">
-              <div class="when">Week 1</div>
-              <div>
-                <h3>We set up your line</h3>
-                <p>
-                  We connect your existing number or provide a new one, and train the agent on your services,
-                  hours, and pricing.
-                </p>
-              </div>
+      <section id="try-it">
+        <div class="wrap rx-split rx-try">
+          <div>
+            <div class="section-head">
+              <p class="rx-kicker">Try it yourself</p>
+              <h2>Don't take our word. Call it.</h2>
+              <p>The demo line is answered by the same agent your customers would reach. Try one of these and hear how it handles it.</p>
+            </div>
+            <a class="btn btn-primary" href="tel:+14706939464">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z" />
+              </svg>
+              (470) 693-9464
+            </a>
+          </div>
+          <ol class="rx-scripts">
+            <li>
+              <div class="tag"><span>01</span> Book a visit</div>
+              <p class="lbl">Say</p>
+              <p class="say">“I need someone to come out Thursday afternoon.”</p>
+              <p class="lbl">Listen for</p>
+              <p class="listen">It offers real time slots and confirms the appointment.</p>
             </li>
-            <li class="step">
-              <div class="when">Every call</div>
-              <div>
-                <h3>The agent answers and handles it</h3>
-                <p>
-                  Books appointments straight into your calendar, answers common questions, and transfers
-                  urgent calls to your cell instantly.
-                </p>
-              </div>
+            <li>
+              <div class="tag"><span>02</span> Ask a question</div>
+              <p class="lbl">Say</p>
+              <p class="say">“What are your hours, and how much is a service call?”</p>
+              <p class="lbl">Listen for</p>
+              <p class="listen">It answers from the business's own information, without stalling.</p>
             </li>
-            <li class="step">
-              <div class="when">Every week</div>
-              <div>
-                <h3>You review, we tune</h3>
-                <p>
-                  You get a weekly summary of calls and bookings. We adjust the script together based on what
-                  we hear.
-                </p>
-              </div>
+            <li>
+              <div class="tag"><span>03</span> Urgent call</div>
+              <p class="lbl">Say</p>
+              <p class="say">“This is an emergency, I need someone right now.”</p>
+              <p class="lbl">Listen for</p>
+              <p class="listen">It recognizes the urgency and moves to transfer you to a person.</p>
+            </li>
+            <li>
+              <div class="tag"><span>04</span> En español</div>
+              <p class="lbl">Say</p>
+              <p class="say">“¿Me pueden atender en español?”</p>
+              <p class="lbl">Listen for</p>
+              <p class="listen">It switches language and keeps going without missing a beat.</p>
             </li>
           </ol>
         </div>
       </section>
 
-      <section id="offer">
+      <section id="pricing" class="tint">
         <div class="wrap">
-          <div class="offer">
-            <h2>Start answering every call this week</h2>
-            <p class="lede">Fully set up around your business, your hours, and your real pricing.</p>
-            <div class="price-row">
-              <div class="price-box">
-                <div class="amount">
-                  $1,500
-                  <span>– $4,000</span>
+          <div class="section-head">
+            <p class="rx-kicker">Pricing</p>
+            <h2>Simple, honest pricing.</h2>
+            <p>Fully set up around your business, your hours, and your real pricing.</p>
+          </div>
+          <div class="rx-split rx-price">
+            <div>
+              <div class="rx-price-stack">
+                <div class="rx-price-card">
+                  <div class="n">01</div>
+                  <div class="amount">$1,500 <span>– $4,000</span></div>
+                  <p class="tag">One-time setup, based on the flows you need</p>
                 </div>
-                <div class="tag">One-time setup, based on the flows you need</div>
+                <div class="rx-price-card">
+                  <div class="n">02</div>
+                  <div class="amount">$300 <span>– $800 /mo</span></div>
+                  <p class="tag">Maintenance + minutes included</p>
+                </div>
               </div>
-              <div class="price-box">
-                <div class="amount">
-                  $300
-                  <span>– $800 /mo</span>
-                </div>
-                <div class="tag">Maintenance + minutes included</div>
+              <div class="guarantee">
+                If you don't notice the difference in answered calls within the first two weeks, we part ways.
+                No penalty, no fine print.
+              </div>
+              <div class="cta-row">
+                <a class="btn btn-primary" href="/contact/?s=ai-receptionist">Book my setup</a>
+                <a class="btn btn-ghost" href="tel:+14706939464">(470) 693-9464</a>
               </div>
             </div>
-            <div class="guarantee">
-              If you don't notice the difference in answered calls within the first two weeks, we part ways.
-              No penalty, no fine print.
-            </div>
-            <div class="cta-row">
-              <a class="btn btn-primary" href="/contact/?s=ai-receptionist">Book my setup</a>
-              <a class="btn btn-ghost" href="tel:+18005550142">Call the demo line again</a>
+            <div class="rx-calc" data-calc data-locale="en">
+              <h3>What are missed calls costing you?</h3>
+              <div class="rx-calc-row">
+                <div class="rx-calc-top">
+                  <label for="calc-calls">Missed calls per week</label>
+                  <output data-out-calls for="calc-calls">10</output>
+                </div>
+                <input id="calc-calls" type="range" min="1" max="60" step="1" value="10" />
+              </div>
+              <div class="rx-calc-row">
+                <div class="rx-calc-top">
+                  <label for="calc-value">Average job value</label>
+                  <output data-out-value for="calc-value">$350</output>
+                </div>
+                <input id="calc-value" type="range" min="50" max="5000" step="50" value="350" />
+              </div>
+              <div class="rx-calc-row">
+                <div class="rx-calc-top">
+                  <label for="calc-rate">Callers who would have booked</label>
+                  <output data-out-rate for="calc-rate">30%</output>
+                </div>
+                <input id="calc-rate" type="range" min="5" max="100" step="5" value="30" />
+              </div>
+              <div class="rx-calc-result-wrap">
+                <p>Revenue walking away each month</p>
+                <p class="rx-calc-result" data-calc-result aria-live="polite">$4,550</p>
+                <p class="rx-calc-note">An estimate from your own numbers, not a promise.</p>
+              </div>
             </div>
           </div>
         </div>
@@ -370,39 +628,49 @@
 
       <section id="faq">
         <div class="wrap">
-          <div class="section-head"><h2>Frequently asked questions</h2></div>
+          <div class="section-head">
+            <p class="rx-kicker">FAQ</p>
+            <h2>Questions owners ask first.</h2>
+          </div>
           <div class="faq">
             <details>
-              <summary>What does the AI receptionist do?</summary>
-              <p>
-                An AI voice agent answers every call to your business, books appointments, and transfers what is urgent. It is live 24/7, in English and Spanish.
-              </p>
+              <summary>Can I keep my current phone number?</summary>
+              <p>Yes. We connect your existing number, or provide a new one if you prefer to keep them separate.</p>
             </details>
             <details>
               <summary>How long does setup take?</summary>
-              <p>
-                The published offer is set up in a week, around your business, your hours, and your real pricing.
-              </p>
+              <p>About a week. We train the agent on your services, hours, and pricing, you listen to it, and then it goes live.</p>
             </details>
             <details>
-              <summary>How much does the AI receptionist cost?</summary>
-              <p>
-                One-time setup is $1,500–$4,000, based on the flows you need. Maintenance plus included minutes is $300–$800 per month.
-              </p>
+              <summary>What happens with a call it can't handle?</summary>
+              <p>Urgent calls and anything outside the script are transferred to your cell, or a message is taken so you can call back.</p>
             </details>
             <details>
-              <summary>What if I do not notice a difference?</summary>
-              <p>
-                If you do not notice the difference in answered calls within the first two weeks, we part ways. No penalty, no fine print.
-              </p>
+              <summary>Does it speak Spanish?</summary>
+              <p>Yes. The same agent handles calls in English and Spanish.</p>
             </details>
             <details>
-              <summary>Can I hear it before I buy?</summary>
-              <p>
-                Yes. The page includes a demo line you can call.
-              </p>
+              <summary>Will callers know they're talking to an AI?</summary>
+              <p>The greeting is yours to decide. We recommend having it introduce itself as your virtual assistant.</p>
+            </details>
+            <details>
+              <summary>Am I locked into a contract?</summary>
+              <p>No. It's month to month and you can cancel anytime. In the first two weeks, if you don't see the difference, we part ways.</p>
             </details>
           </div>
+        </div>
+      </section>
+
+      <section class="rx-final">
+        <div class="wrap">
+          <h2>Start answering every call this week.</h2>
+          <p>Hear it first. Then we set it up around your business.</p>
+          <a class="rx-final-phone" href="tel:+14706939464">(470) 693-9464</a>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="tel:+14706939464">Call the demo line</a>
+            <a class="btn btn-light" href="/contact/?s=ai-receptionist">Book my setup</a>
+          </div>
+          <p class="microcopy">No long contracts. Cancel anytime.</p>
         </div>
       </section>
 
@@ -493,6 +761,7 @@
         </div>
       </div>
     </footer>
-    <script src="/assets/js/site.js?v=20261015" defer></script>
+    <script src="/assets/js/site.js?v=20261221" defer></script>
+    <script src="/assets/js/receptionist.js?v=20261221" defer></script>
   </body>
 </html>

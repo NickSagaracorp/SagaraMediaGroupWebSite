@@ -9,6 +9,7 @@
       "ai-automation": "Automatización con IA",
       "respuesta-a-leads": "Respuesta a leads con IA",
       "recepcionista-ia": "Recepcionista con IA",
+      "ai-receptionist": "Recepcionista con IA",
       "procesamiento-de-documentos": "Procesamiento de documentos",
       "automatizacion-de-marketing": "Automatización de marketing",
       "crm-steps": "Acceso anticipado a CRM Steps",
