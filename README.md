@@ -16,4 +16,4 @@ npm run dev
 
 ## Checks
 
-`npm run check` validates a single H1, canonical tags, bidirectional hreflang against `sitemap.xml`, JSON-LD, internal links, About navigation, FAQ coverage, `llms.txt` URLs, language switchers, and title/description lengths.
+`npm run check` validates a single H1, canonical tags, bidirectional hreflang against `sitemap.xml`, JSON-LD, internal links, About navigation, FAQ coverage, `llms.txt` URLs, language switchers, title/description lengths, title length of 60 characters or fewer, canonical Organization `@id` values, and Article `datePublished`/`dateModified` on the Hispanic-business pages.

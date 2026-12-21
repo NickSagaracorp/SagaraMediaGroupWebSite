@@ -4,6 +4,7 @@
   X-Frame-Options: SAMEORIGIN
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self' https://formspree.io; script-src 'self' 'unsafe-inline' https://assets.calendly.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://assets.calendly.com; font-src 'self' https://fonts.gstatic.com https://assets.calendly.com; img-src 'self' data: https://i.ytimg.com https://*.ytimg.com https://calendly.com https://*.calendly.com https://assets.calendly.com; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://calendly.com https://*.calendly.com; connect-src 'self' https://formspree.io https://calendly.com https://*.calendly.com https://assets.calendly.com; media-src 'self' https://www.youtube-nocookie.com https://www.youtube.com
 
 /assets/css/*
   Cache-Control: public, max-age=31536000, immutable

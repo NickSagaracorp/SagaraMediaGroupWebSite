@@ -38,25 +38,42 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/assets/css/site.css?v=20261015" />
+    <script>
+      (function () {
+        if (!location.pathname.startsWith("/es/")) return;
+        document.documentElement.lang = "es";
+        document.title = "Página no encontrada — Sagara Media Group";
+        var desc = document.querySelector('meta[name="description"]');
+        if (desc) desc.setAttribute("content", "La página que buscas no existe o se ha movido.");
+        var ogTitle = document.querySelector('meta[property="og:title"]');
+        if (ogTitle) ogTitle.setAttribute("content", "Página no encontrada — Sagara Media Group");
+        var ogDesc = document.querySelector('meta[property="og:description"]');
+        if (ogDesc) ogDesc.setAttribute("content", "La página que buscas no existe o se ha movido.");
+        var twTitle = document.querySelector('meta[name="twitter:title"]');
+        if (twTitle) twTitle.setAttribute("content", "Página no encontrada — Sagara Media Group");
+        var twDesc = document.querySelector('meta[name="twitter:description"]');
+        if (twDesc) twDesc.setAttribute("content", "La página que buscas no existe o se ha movido.");
+      })();
+    </script>
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main" id="skipLink">Skip to content</a>
     <header class="site">
-      <nav class="nav" aria-label="Main">
-        <a class="logo" href="/">
+      <nav class="nav" aria-label="Main" id="mainNav">
+        <a class="logo" href="/" id="logoLink">
           <img src="/assets/img/logo.svg" alt="Sagara Media Group" width="122" height="32" />
         </a>
         <div class="nav-links" id="navLinks">
-          <a href="/software/">Software</a>
-          <a href="/ai-automation/">AI Automation</a>
-          <a href="/crm-steps/">CRM Steps</a>
-          <a href="/digital/">Digital</a>
-          <a href="/about/">About</a>
-          <a class="btn btn-primary nav-cta-mobile" href="/contact/?s=general">Book a diagnostic call</a>
+          <a href="/software/" id="navSoftware">Software</a>
+          <a href="/ai-automation/" id="navAi">AI Automation</a>
+          <a href="/crm-steps/" id="navCrm">CRM Steps</a>
+          <a href="/digital/" id="navDigital">Digital</a>
+          <a href="/about/" id="navAbout">About</a>
+          <a class="btn btn-primary nav-cta-mobile" href="/contact/?s=general" id="navCtaMobile">Book a diagnostic call</a>
         </div>
         <div class="nav-right">
-          <a class="lang-switch" href="/es/" hreflang="es" lang="es" aria-label="Versión en español">ES</a>
-          <a class="btn btn-primary nav-cta" href="/contact/?s=general">
+          <a class="lang-switch" href="/es/" hreflang="es" lang="es" aria-label="Versión en español" id="langSwitch">ES</a>
+          <a class="btn btn-primary nav-cta" href="/contact/?s=general" id="navCta">
             <svg
               viewBox="0 0 24 24"
               width="16"
@@ -104,14 +121,15 @@
     <main id="main">
       <section class="router-hero">
         <div class="wrap">
-          <h1>This page doesn't exist or has moved.</h1>
-          <p class="lede">
+          <h1 id="notFoundTitle">This page doesn't exist or has moved.</h1>
+          <p class="lede" id="notFoundLede">
             We reorganized the site by the problem you need to solve. Start from the home page or pick an
             area.
           </p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="/">Go to home</a>
-            <a class="btn btn-ghost" href="/es/" hreflang="es" lang="es">Español</a>
+            <a class="btn btn-primary" href="/" id="homeCta">Go to home</a>
+            <a class="btn btn-ghost" href="/contact/" id="contactCta">Contact</a>
+            <a class="btn btn-ghost" href="/es/" hreflang="es" lang="es" id="altLangCta">Español</a>
           </div>
         </div>
       </section>
@@ -121,7 +139,7 @@
         <div class="foot-grid">
           <div class="foot-brand">
             <img src="/assets/img/logo.svg" alt="Sagara Media Group" width="107" height="28" loading="lazy" />
-            <p>
+            <p id="footBrandCopy">
               We solve operational problems for small and mid-sized businesses with AI, automation, custom
               software, and digital marketing.
             </p>
@@ -129,60 +147,137 @@
           <div class="foot-col">
             <h2>Sagara Software</h2>
             <ul>
-              <li><a href="/software/">Custom software</a></li>
-              <li><a href="/software/legacy-dotnet-modernization/">Legacy .NET modernization</a></li>
-              <li><a href="/software/quickbooks-integration/">QuickBooks integration</a></li>
-              <li><a href="/software/custom-crm-development/">Custom CRM development</a></li>
-              <li><a href="/software/api-integration/">API &amp; system integration</a></li>
-              <li><a href="/software/free-audit/">Free audit</a></li>
+              <li><a href="/software/" id="footSoftware">Custom software</a></li>
+              <li><a href="/software/legacy-dotnet-modernization/" id="footDotnet">Legacy .NET modernization</a></li>
+              <li><a href="/software/quickbooks-integration/" id="footQb">QuickBooks integration</a></li>
+              <li><a href="/software/custom-crm-development/" id="footCrmDev">Custom CRM development</a></li>
+              <li><a href="/software/api-integration/" id="footApi">API &amp; system integration</a></li>
+              <li><a href="/software/free-audit/" id="footAudit">Free audit</a></li>
             </ul>
           </div>
           <div class="foot-col">
             <h2>Sagara AI Automation</h2>
             <ul>
-              <li><a href="/ai-automation/lead-response/">AI lead response</a></li>
-              <li><a href="/ai-automation/ai-receptionist/">AI receptionist</a></li>
-              <li><a href="/ai-automation/document-processing/">Document processing</a></li>
-              <li><a href="/ai-automation/marketing-automation/">Marketing automation</a></li>
+              <li><a href="/ai-automation/lead-response/" id="footLead">AI lead response</a></li>
+              <li><a href="/ai-automation/ai-receptionist/" id="footRx">AI receptionist</a></li>
+              <li><a href="/ai-automation/document-processing/" id="footDocs">Document processing</a></li>
+              <li><a href="/ai-automation/marketing-automation/" id="footMkt">Marketing automation</a></li>
             </ul>
           </div>
           <div class="foot-col">
             <h2>CRM Steps</h2>
             <ul>
-              <li><a href="/crm-steps/">Vision &amp; early access</a></li>
+              <li><a href="/crm-steps/" id="footCrm">Vision &amp; early access</a></li>
             </ul>
           </div>
           <div class="foot-col">
             <h2>Sagara Digital</h2>
             <ul>
-              <li><a href="/digital/advertising/">Paid ads</a></li>
-              <li><a href="/digital/lead-generation/">Lead generation</a></li>
-              <li><a href="/digital/">Digital strategy</a></li>
+              <li><a href="/digital/advertising/" id="footAds">Paid ads</a></li>
+              <li><a href="/digital/lead-generation/" id="footLeads">Lead generation</a></li>
+              <li><a href="/digital/hispanic-businesses-georgia/" id="footHispanic">Hispanic businesses in Georgia</a></li>
+              <li><a href="/digital/" id="footDigital">Digital strategy</a></li>
             </ul>
           </div>
         </div>
         <div class="foot-fine">
-          <span>
+          <span id="footLegal">
             ©
             <span id="year">2026</span>
             Sagara Media Group. All rights reserved. Buford, Georgia — serving businesses across the US.
           </span>
           <span>
-            <a href="/contact/">Contact</a>
+            <a href="/contact/" id="footContact">Contact</a>
             ·
-            <a href="/about/">About</a>
+            <a href="/about/" id="footAbout">About</a>
             ·
-            <a href="/testimonials/">Testimonials</a>
+            <a href="/testimonials/" id="footTestimonials">Testimonials</a>
             ·
-            <a href="/privacy-policy/">Privacy Policy</a>
+            <a href="/privacy-policy/" id="footPrivacy">Privacy Policy</a>
             ·
-            <a href="/terms-and-conditions/">Terms &amp; Conditions</a>
+            <a href="/terms-and-conditions/" id="footTerms">Terms &amp; Conditions</a>
             ·
-            <a href="/es/" hreflang="es" lang="es">Español</a>
+            <a href="/es/" hreflang="es" lang="es" id="footLang">Español</a>
           </span>
         </div>
       </div>
     </footer>
+    <script>
+      (function () {
+        if (!location.pathname.startsWith("/es/")) return;
+        var set = function (id, attrs) {
+          var el = document.getElementById(id);
+          if (!el) return;
+          Object.keys(attrs).forEach(function (key) {
+            if (key === "text") el.textContent = attrs[key];
+            else if (key === "html") el.innerHTML = attrs[key];
+            else el.setAttribute(key, attrs[key]);
+          });
+        };
+        set("skipLink", { text: "Saltar al contenido" });
+        set("mainNav", { "aria-label": "Principal" });
+        set("logoLink", { href: "/es/" });
+        set("navSoftware", { href: "/es/software/" });
+        set("navAi", { href: "/es/automatizacion-ia/", text: "Automatización IA" });
+        set("navCrm", { href: "/es/crm-steps/" });
+        set("navDigital", { href: "/es/digital/" });
+        set("navAbout", { href: "/es/nosotros/", text: "Nosotros" });
+        set("navCtaMobile", { href: "/es/contacto/?s=general", text: "Agenda un diagnóstico" });
+        set("langSwitch", {
+          href: "/",
+          hreflang: "en",
+          lang: "en",
+          "aria-label": "English version",
+          text: "EN",
+        });
+        var navCta = document.getElementById("navCta");
+        if (navCta) {
+          navCta.setAttribute("href", "/es/contacto/?s=general");
+          navCta.childNodes.forEach(function (node) {
+            if (node.nodeType === 3 && node.textContent.trim()) node.textContent = " Agenda un diagnóstico ";
+          });
+        }
+        set("navToggle", { "aria-label": "Abrir menú" });
+        set("notFoundTitle", { text: "Esta página no existe o se ha movido." });
+        set("notFoundLede", {
+          text: "Reorganizamos el sitio según el problema que necesitas resolver. Empieza desde el inicio o elige un área.",
+        });
+        set("homeCta", { href: "/es/", text: "Ir al inicio" });
+        set("contactCta", { href: "/es/contacto/", text: "Contacto" });
+        set("altLangCta", { href: "/", hreflang: "en", lang: "en", text: "English" });
+        set("footBrandCopy", {
+          text: "Resolvemos problemas operativos de pequeños y medianos negocios con IA, automatización, software a medida y marketing digital.",
+        });
+        set("footSoftware", { href: "/es/software/", text: "Software a medida" });
+        set("footDotnet", { href: "/es/software/modernizacion-dotnet/", text: "Modernización de .NET legado" });
+        set("footQb", { href: "/es/software/integracion-quickbooks/", text: "Integración de QuickBooks" });
+        set("footCrmDev", { href: "/es/software/crm-a-medida/", text: "Desarrollo de CRM a medida" });
+        set("footApi", { href: "/es/software/integraciones-y-apis/", text: "Integración de APIs y sistemas" });
+        set("footAudit", { href: "/es/software/auditoria-gratuita/", text: "Auditoría gratuita" });
+        set("footLead", { href: "/es/automatizacion-ia/respuesta-a-leads/", text: "Respuesta a leads" });
+        set("footRx", { href: "/es/automatizacion-ia/recepcionista-ia/", text: "Recepcionista con IA" });
+        set("footDocs", { href: "/es/automatizacion-ia/procesamiento-de-documentos/", text: "Procesamiento de documentos" });
+        set("footMkt", { href: "/es/automatizacion-ia/automatizacion-de-marketing/", text: "Automatización de marketing" });
+        set("footCrm", { href: "/es/crm-steps/", text: "Visión y acceso anticipado" });
+        set("footAds", { href: "/es/digital/publicidad/", text: "Publicidad digital" });
+        set("footLeads", { href: "/es/digital/generacion-de-leads/", text: "Generación de leads" });
+        set("footHispanic", { href: "/es/digital/negocios-hispanos-georgia/", text: "Negocios hispanos en Georgia" });
+        set("footDigital", { href: "/es/digital/", text: "Estrategia digital" });
+        var footLegal = document.getElementById("footLegal");
+        if (footLegal) {
+          footLegal.innerHTML =
+            '© <span id="year">' +
+            new Date().getFullYear() +
+            "</span> Sagara Media Group. Todos los derechos reservados. Buford, Georgia — atendemos a todo EE. UU.";
+        }
+        set("footContact", { href: "/es/contacto/", text: "Contacto" });
+        set("footAbout", { href: "/es/nosotros/", text: "Nosotros" });
+        set("footTestimonials", { href: "/es/testimonios/", text: "Testimonios" });
+        set("footPrivacy", { href: "/es/politica-de-privacidad/", text: "Privacidad" });
+        set("footTerms", { href: "/es/terminos-y-condiciones/", text: "Términos" });
+        set("footLang", { href: "/", hreflang: "en", lang: "en", text: "English" });
+      })();
+    </script>
     <script src="/assets/js/site.js?v=20261015" defer></script>
   </body>
 </html>
