@@ -1,6 +1,6 @@
 # Sagara Media Group
 
-> Sagara Media Group LLC (Buford, Georgia) helps small and mid-sized businesses with custom software, AI automation (lead response, AI receptionist, document processing), paid ads, and lead generation. The company works in English and Spanish and is led by Nicolás Rodríguez.
+> Sagara Media Group LLC (Buford, Georgia) helps small and mid-sized businesses with custom software, AI automation (lead response, AI receptionist, document processing, marketing automation), paid ads, and lead generation. The company works in English and Spanish and is led by Nicolás Rodríguez.
 
 ## Services
 
@@ -14,8 +14,17 @@
 - [AI lead response](https://sagaramediagroup.com/ai-automation/lead-response/): replies to every lead in under 90 seconds
 - [AI receptionist](https://sagaramediagroup.com/ai-automation/ai-receptionist/): answers calls, books appointments, and transfers urgent calls, 24/7, in English and Spanish
 - [Document processing](https://sagaramediagroup.com/ai-automation/document-processing/): invoices, contracts, and purchase orders turned into validated data
-- [CRM Steps](https://sagaramediagroup.com/crm-steps/): CRM and client-portal platform in development, with early access and no published launch date
+- [Marketing automation](https://sagaramediagroup.com/ai-automation/marketing-automation/): follow-up and nurturing by email, SMS, and WhatsApp on the CRM you already use
+- [CRM Steps](https://sagaramediagroup.com/crm-steps/): multi-vertical CRM and client-portal platform in development, with early access and no published launch date
 - [Sagara Digital](https://sagaramediagroup.com/digital/): paid ads, lead generation, and digital strategy
+- [Paid ads](https://sagaramediagroup.com/digital/advertising/): Meta and Google Ads audit, restructuring, and optimization
+- [Lead generation](https://sagaramediagroup.com/digital/lead-generation/): campaigns, landing pages, and follow-up measured by cost per real customer
+- [Hispanic businesses in Georgia](https://sagaramediagroup.com/digital/hispanic-businesses-georgia/): bilingual digital marketing for Hispanic-owned businesses in Georgia and Atlanta
+
+## Company
+
+- [About](https://sagaramediagroup.com/about/): Sagara Media Group LLC and founder Nicolás Rodríguez
+- [Testimonials](https://sagaramediagroup.com/testimonials/): published client videos and long-term relationships
 
 ## Español
 
@@ -30,10 +39,14 @@
 - [Respuesta a leads](https://sagaramediagroup.com/es/automatizacion-ia/respuesta-a-leads/)
 - [Recepcionista con IA](https://sagaramediagroup.com/es/automatizacion-ia/recepcionista-ia/)
 - [Procesamiento de documentos](https://sagaramediagroup.com/es/automatizacion-ia/procesamiento-de-documentos/)
-- [Automatización de marketing](https://sagaramediagroup.com/es/automatizacion-ia/automatizacion-de-marketing/) (solo en español)
+- [Automatización de marketing](https://sagaramediagroup.com/es/automatizacion-ia/automatizacion-de-marketing/)
 - [CRM Steps](https://sagaramediagroup.com/es/crm-steps/)
 - [Sagara Digital](https://sagaramediagroup.com/es/digital/)
-- [Publicidad en Meta y Google Ads](https://sagaramediagroup.com/es/digital/publicidad/) (solo en español)
+- [Publicidad en Meta y Google Ads](https://sagaramediagroup.com/es/digital/publicidad/)
+- [Generación de leads](https://sagaramediagroup.com/es/digital/generacion-de-leads/)
+- [Negocios hispanos en Georgia](https://sagaramediagroup.com/es/digital/negocios-hispanos-georgia/)
+- [Nosotros](https://sagaramediagroup.com/es/nosotros/)
+- [Testimonios](https://sagaramediagroup.com/es/testimonios/)
 
 ## Contact
 
