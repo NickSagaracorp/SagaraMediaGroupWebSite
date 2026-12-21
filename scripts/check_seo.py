@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate Hallazgo 3 and Hallazgos 6–19 against the static site in public/."""
+"""Validate Hallazgo 3, Hallazgos 6–19, and Round 2 SEO/AEO checks against public/."""
 
 from __future__ import annotations
 
@@ -14,6 +14,11 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public"
 SITE = "https://sagaramediagroup.com"
+ORG_ID = "https://sagaramediagroup.com/#organization"
+ARTICLE_PAGES = {
+    "digital/hispanic-businesses-georgia/index.html",
+    "es/digital/negocios-hispanos-georgia/index.html",
+}
 
 HALLAZGO_12 = {
     "index.html": {"desc_max": 160},
@@ -153,6 +158,16 @@ def local_path_for_url(url: str) -> Path:
     return PUBLIC / path.lstrip("/") / "index.html"
 
 
+def walk_nodes(obj: object):
+    if isinstance(obj, dict):
+        yield obj
+        for value in obj.values():
+            yield from walk_nodes(value)
+    elif isinstance(obj, list):
+        for value in obj:
+            yield from walk_nodes(value)
+
+
 def schema_types(parsed: list[object]) -> set[str]:
     types: set[str] = set()
     for item in parsed:
@@ -209,6 +224,10 @@ def main() -> int:
     headers = (PUBLIC / "_headers").read_text(encoding="utf-8")
     if "Content-Type: text/plain; charset=utf-8" not in headers:
         fail(errors, "llms.txt Content-Type header missing")
+    if "Content-Security-Policy:" not in headers:
+        fail(errors, "Content-Security-Policy header missing")
+    if not (PUBLIC / "favicon.ico").exists():
+        fail(errors, "public/favicon.ico missing")
 
     html_pages = sorted(PUBLIC.rglob("*.html"))
     for path in html_pages:
@@ -249,6 +268,10 @@ def main() -> int:
             fail(errors, f"{rel} description still over 160 ({len(desc)})")
         if rel in NEW_PAGES and len(title) > 70:
             fail(errors, f"{rel} new-page title length {len(title)}")
+        if title and len(title) > 60:
+            fail(errors, f"{rel} title length {len(title)} exceeds 60")
+        if rel in ARTICLE_PAGES and "Sagara" not in title:
+            fail(errors, f"{rel} title missing Sagara")
 
         parsed = []
         for raw_schema in page.schemas:
@@ -258,6 +281,29 @@ def main() -> int:
                 fail(errors, f"{rel} invalid JSON-LD: {exc}")
 
         types = schema_types(parsed)
+        for item in parsed:
+            for node in walk_nodes(item):
+                node_type = node.get("@type")
+                types_for_node = node_type if isinstance(node_type, list) else [node_type]
+                if "Organization" in types_for_node and node.get("@id") != ORG_ID:
+                    fail(errors, f"{rel} Organization missing canonical @id")
+                if node_type == "Article":
+                    if node.get("datePublished") != "2026-12-21" or node.get("dateModified") != "2026-12-21":
+                        fail(errors, f"{rel} Article missing datePublished/dateModified")
+        if rel in ARTICLE_PAGES:
+            articles = [
+                node
+                for item in parsed
+                for node in walk_nodes(item)
+                if node.get("@type") == "Article"
+            ]
+            if not articles:
+                fail(errors, f"{rel} missing Article JSON-LD")
+            for article in articles:
+                if article.get("datePublished") != "2026-12-21":
+                    fail(errors, f"{rel} Article datePublished is {article.get('datePublished')}")
+                if article.get("dateModified") != "2026-12-21":
+                    fail(errors, f"{rel} Article dateModified is {article.get('dateModified')}")
         if rel in FAQ_REQUIRED:
             if "FAQPage" not in types:
                 fail(errors, f"{rel} missing FAQPage JSON-LD")
