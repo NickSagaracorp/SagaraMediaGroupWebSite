@@ -16,4 +16,4 @@ npm run dev
 
 ## Checks
 
-`npm run check` validates hreflang pairs against `sitemap.xml`, Organization and CRM Steps JSON-LD, `llms.txt` URLs, the language switcher on Spanish-only pages, and title/description lengths.
+`npm run check` validates a single H1, canonical tags, bidirectional hreflang against `sitemap.xml`, JSON-LD, internal links, About navigation, FAQ coverage, `llms.txt` URLs, language switchers, and title/description lengths.

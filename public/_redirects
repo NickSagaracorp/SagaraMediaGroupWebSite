@@ -4,6 +4,10 @@
 /appointments  /contact/  301
 /appointments/  /contact/  301
 
+# Audit-suggested English ads URL
+/digital/paid-ads  /digital/advertising/  301
+/digital/paid-ads/  /digital/advertising/  301
+
 # Apps: la raíz /apps/ lleva a la política de privacidad general de las apps
 /apps  /apps/privacy-policy/  301
 /apps/  /apps/privacy-policy/  301

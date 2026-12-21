@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://sagaramediagroup.com/</loc>
-    <lastmod>2026-09-23</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://sagaramediagroup.com/es/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sagaramediagroup.com/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/"/>
   </url>
   <url>
     <loc>https://sagaramediagroup.com/es/</loc>
-    <lastmod>2026-09-23</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://sagaramediagroup.com/es/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sagaramediagroup.com/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/"/>
@@ -155,40 +155,116 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/ai-automation/document-processing/"/>
   </url>
   <url>
+    <loc>https://sagaramediagroup.com/ai-automation/marketing-automation/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sagaramediagroup.com/es/automatizacion-ia/automatizacion-de-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sagaramediagroup.com/ai-automation/marketing-automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/ai-automation/marketing-automation/"/>
+  </url>
+  <url>
     <loc>https://sagaramediagroup.com/es/automatizacion-ia/automatizacion-de-marketing/</loc>
-    <lastmod>2026-09-23</lastmod>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sagaramediagroup.com/es/automatizacion-ia/automatizacion-de-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sagaramediagroup.com/ai-automation/marketing-automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/ai-automation/marketing-automation/"/>
   </url>
   <url>
     <loc>https://sagaramediagroup.com/crm-steps/</loc>
-    <lastmod>2026-09-23</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://sagaramediagroup.com/es/crm-steps/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sagaramediagroup.com/crm-steps/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/crm-steps/"/>
   </url>
   <url>
     <loc>https://sagaramediagroup.com/es/crm-steps/</loc>
-    <lastmod>2026-09-23</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://sagaramediagroup.com/es/crm-steps/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sagaramediagroup.com/crm-steps/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/crm-steps/"/>
   </url>
   <url>
     <loc>https://sagaramediagroup.com/digital/</loc>
-    <lastmod>2026-09-23</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://sagaramediagroup.com/es/digital/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sagaramediagroup.com/digital/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/digital/"/>
   </url>
   <url>
     <loc>https://sagaramediagroup.com/es/digital/</loc>
-    <lastmod>2026-09-23</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://sagaramediagroup.com/es/digital/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sagaramediagroup.com/digital/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/digital/"/>
   </url>
   <url>
+    <loc>https://sagaramediagroup.com/digital/advertising/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sagaramediagroup.com/es/digital/publicidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sagaramediagroup.com/digital/advertising/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/digital/advertising/"/>
+  </url>
+  <url>
     <loc>https://sagaramediagroup.com/es/digital/publicidad/</loc>
-    <lastmod>2026-09-23</lastmod>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sagaramediagroup.com/es/digital/publicidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sagaramediagroup.com/digital/advertising/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/digital/advertising/"/>
+  </url>
+  <url>
+    <loc>https://sagaramediagroup.com/digital/lead-generation/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sagaramediagroup.com/es/digital/generacion-de-leads/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sagaramediagroup.com/digital/lead-generation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/digital/lead-generation/"/>
+  </url>
+  <url>
+    <loc>https://sagaramediagroup.com/es/digital/generacion-de-leads/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sagaramediagroup.com/es/digital/generacion-de-leads/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sagaramediagroup.com/digital/lead-generation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/digital/lead-generation/"/>
+  </url>
+  <url>
+    <loc>https://sagaramediagroup.com/digital/hispanic-businesses-georgia/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sagaramediagroup.com/es/digital/negocios-hispanos-georgia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sagaramediagroup.com/digital/hispanic-businesses-georgia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/digital/hispanic-businesses-georgia/"/>
+  </url>
+  <url>
+    <loc>https://sagaramediagroup.com/es/digital/negocios-hispanos-georgia/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sagaramediagroup.com/es/digital/negocios-hispanos-georgia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sagaramediagroup.com/digital/hispanic-businesses-georgia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/digital/hispanic-businesses-georgia/"/>
+  </url>
+  <url>
+    <loc>https://sagaramediagroup.com/about/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sagaramediagroup.com/es/nosotros/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sagaramediagroup.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/about/"/>
+  </url>
+  <url>
+    <loc>https://sagaramediagroup.com/es/nosotros/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sagaramediagroup.com/es/nosotros/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sagaramediagroup.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/about/"/>
+  </url>
+  <url>
+    <loc>https://sagaramediagroup.com/testimonials/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sagaramediagroup.com/es/testimonios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sagaramediagroup.com/testimonials/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/testimonials/"/>
+  </url>
+  <url>
+    <loc>https://sagaramediagroup.com/es/testimonios/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sagaramediagroup.com/es/testimonios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sagaramediagroup.com/testimonials/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sagaramediagroup.com/testimonials/"/>
   </url>
   <url>
     <loc>https://sagaramediagroup.com/contact/</loc>
