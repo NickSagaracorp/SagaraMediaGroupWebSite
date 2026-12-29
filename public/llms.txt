@@ -4,12 +4,12 @@
 
 ## Services
 
-- [Sagara Software](https://sagaramediagroup.com/software/): custom software, legacy .NET modernization, QuickBooks integration, custom CRM development, API and system integration, and a free software audit
+- [Sagara Software](https://sagaramediagroup.com/software/): custom software, legacy .NET modernization, QuickBooks integration, custom CRM development, API and system integration, and a paid Executive Diagnostic
 - [Legacy .NET modernization](https://sagaramediagroup.com/software/legacy-dotnet-modernization/): ASP.NET Web Forms, MVC, and .NET Framework applications moved to .NET 10
 - [QuickBooks integration](https://sagaramediagroup.com/software/quickbooks-integration/): QuickBooks Online connected to a CRM, store, payments, or operations system
 - [Custom CRM development](https://sagaramediagroup.com/software/custom-crm-development/): CRMs built around the sales process, or extensions of HubSpot, Salesforce, or GoHighLevel
 - [API and system integration](https://sagaramediagroup.com/software/api-integration/): applications, payment gateways, banks, and SaaS tools connected with documented APIs
-- [Free software audit](https://sagaramediagroup.com/software/free-audit/): a 30-minute review of systems, manual processes, and missing integrations
+- [Executive Diagnostic](https://sagaramediagroup.com/software/executive-diagnostic/): a paid session for operating businesses, credited toward the project if the client proceeds
 - [Sagara AI Automation](https://sagaramediagroup.com/ai-automation/): ready-made AI solutions for lead response, reception, documents, and follow-up
 - [AI lead response](https://sagaramediagroup.com/ai-automation/lead-response/): replies to every lead in under 90 seconds
 - [AI receptionist](https://sagaramediagroup.com/ai-automation/ai-receptionist/): answers calls, books appointments, and transfers urgent calls, 24/7, in English and Spanish
@@ -34,7 +34,7 @@
 - [Integración de QuickBooks](https://sagaramediagroup.com/es/software/integracion-quickbooks/)
 - [CRM a medida](https://sagaramediagroup.com/es/software/crm-a-medida/)
 - [Integraciones y APIs](https://sagaramediagroup.com/es/software/integraciones-y-apis/)
-- [Auditoría gratuita](https://sagaramediagroup.com/es/software/auditoria-gratuita/)
+- [Diagnóstico ejecutivo](https://sagaramediagroup.com/es/software/diagnostico-ejecutivo/)
 - [Automatización con IA](https://sagaramediagroup.com/es/automatizacion-ia/)
 - [Respuesta a leads](https://sagaramediagroup.com/es/automatizacion-ia/respuesta-a-leads/)
 - [Recepcionista con IA](https://sagaramediagroup.com/es/automatizacion-ia/recepcionista-ia/)
