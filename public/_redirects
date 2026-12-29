@@ -1,5 +1,11 @@
 # Exact rules first so they are not shadowed by later splats.
 
+# Old free software audit URLs → paid Executive Diagnostic
+/software/free-audit  /software/executive-diagnostic/  301
+/software/free-audit/  /software/executive-diagnostic/  301
+/es/software/auditoria-gratuita  /es/software/diagnostico-ejecutivo/  301
+/es/software/auditoria-gratuita/  /es/software/diagnostico-ejecutivo/  301
+
 # Enlace antiguo de LinkedIn ("Book your free consultation")
 /appointments  /contact/  301
 /appointments/  /contact/  301
