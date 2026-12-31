@@ -12,7 +12,7 @@ npm run check
 npm run dev
 ```
 
-`public/_redirects` and `public/_headers` are the native Workers static-asset files. `/appointments` and `/appointments/` 301 to `/contact/`.
+`public/_redirects` and `public/_headers` are the native Workers static-asset files. `/appointments` and `/appointments/` 301 to `/contact/`. `/software/free-audit/` 301s to `/software/executive-diagnostic/`, and `/es/software/auditoria-gratuita/` 301s to `/es/software/diagnostico-ejecutivo/`.
 
 ## Checks
 

@@ -208,7 +208,14 @@ def main() -> int:
         fail(errors, f"sitemap.xml is not valid XML: {exc}")
 
     redirects = (PUBLIC / "_redirects").read_text(encoding="utf-8")
-    for rule in ("/appointments  /contact/  301", "/appointments/  /contact/  301"):
+    for rule in (
+        "/appointments  /contact/  301",
+        "/appointments/  /contact/  301",
+        "/software/free-audit  /software/executive-diagnostic/  301",
+        "/software/free-audit/  /software/executive-diagnostic/  301",
+        "/es/software/auditoria-gratuita  /es/software/diagnostico-ejecutivo/  301",
+        "/es/software/auditoria-gratuita/  /es/software/diagnostico-ejecutivo/  301",
+    ):
         if rule not in redirects:
             fail(errors, f"missing redirect rule: {rule}")
 

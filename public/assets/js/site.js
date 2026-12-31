@@ -17,7 +17,8 @@
       publicidad: "Auditoría de publicidad",
       "generacion-de-leads": "Generación de leads",
       "estrategia-digital": "Estrategia digital",
-      "auditoria-software": "Auditoría gratuita de software y automatización",
+      "auditoria-software": "Diagnóstico ejecutivo",
+      "diagnostico-ejecutivo": "Diagnóstico ejecutivo",
     },
     en: {
       general: "General diagnostic",
@@ -29,10 +30,11 @@
       "marketing-automation": "Marketing automation",
       "crm-steps": "CRM Steps early access",
       digital: "Sagara Digital",
-      "ads-audit": "Free ads audit",
+      "ads-audit": "Paid ads written review",
       "lead-generation": "Lead generation",
       "digital-strategy": "Digital strategy",
-      "software-audit": "Free software & automation audit",
+      "software-audit": "Executive Diagnostic",
+      "executive-diagnostic": "Executive Diagnostic",
     },
   };
 
@@ -124,7 +126,11 @@
   var widget = document.querySelector(".calendly-inline-widget[data-base-url]");
   if (widget) {
     var params = new URLSearchParams(window.location.search);
-    var service = (params.get("s") || "general").replace(/[^a-z0-9-]/gi, "").slice(0, 60);
+    var path = window.location.pathname;
+    var fallback = "general";
+    if (path.indexOf("/software/executive-diagnostic") === 0) fallback = "executive-diagnostic";
+    if (path.indexOf("/es/software/diagnostico-ejecutivo") === 0) fallback = "diagnostico-ejecutivo";
+    var service = (params.get("s") || fallback).replace(/[^a-z0-9-]/gi, "").slice(0, 60);
     var url =
       widget.getAttribute("data-base-url") +
       "?utm_source=sagaramediagroup.com&utm_medium=website&utm_content=" +
